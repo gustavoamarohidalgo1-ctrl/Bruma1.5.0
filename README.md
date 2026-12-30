@@ -134,7 +134,7 @@ Para comparar las mediciones por sistema, [descarga los resultados](https://gith
 
 ## Proyecto
 
-Descomprime las fuentes y abre en Android Studio la carpeta que contiene `settings.gradle.kts`. Desde una terminal, sitúate en esa carpeta.
+Clona el repositorio o descomprime las fuentes y abre en Android Studio la carpeta que contiene `settings.gradle.kts`. Para usar la terminal, sitúate en esa misma carpeta.
 
 Se utilizó JDK 21, Android SDK 36, Gradle 8.13, Android Gradle Plugin 8.10.1 y Kotlin 2.2.10. La configuración compila para Java 17. Están incluidos los binarios de filtrado para arm64-v8a, armeabi-v7a y x86_64, las reglas compiladas y sus fuentes. Para la compilación normal no hace falta instalar Rust ni el NDK.
 
@@ -149,6 +149,8 @@ Para ejecutar las pruebas locales, el análisis de Android y la compilación de 
 | `prueba` | `app.bruma.browser.prueba` | `prueba/app-prueba.apk` optimizado y firmado con la clave de desarrollo |
 | `debug` | `app.bruma.browser.debug` | `debug/app-debug.apk` para instrumentación |
 | `release` | `app.bruma.browser` | `release/app-release.apk` con la firma configurada o `release/app-release-unsigned.apk` sin ella |
+
+**Para reproducir la compilación verificada**, extrae el [ZIP de fuentes de la versión 1.5.0](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/Bruma-1.5.0-fuentes.zip) fuera de cualquier repositorio Git. Al compilar un clon, Gradle incluye el identificador del commit en `META-INF/version-control-info.textproto`. Este dato cambia la huella del contenido que comprueba el verificador de distribución. La firma de prueba también depende de la clave local. El [informe de reconstrucción](VERIFICACION.md#dos-reconstrucciones-locales) detalla qué se comparó.
 
 Para una actualización de distribución usa `./gradlew assembleRelease` en el entorno que conserva la clave original. Protege `.private/bruma.jks` y `.private/firma.properties`. Una firma nueva no permite actualizar la instalación anterior. Comprueba la identidad con `python3 tools/verificar_apk.py --distribucion nueva.apk --anterior anterior.apk` y consulta la [verificación](VERIFICACION.md). Las fuentes excluyen claves y contraseñas.
 
