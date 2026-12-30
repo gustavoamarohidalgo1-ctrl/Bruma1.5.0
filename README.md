@@ -2,7 +2,11 @@
 
 **Bruma mantiene en silencio las páginas web.** Puedes leer un artículo sin distracciones, ver un vídeo con subtítulos o ponerlo en pausa mientras escuchas otra aplicación. El navegador deja intacto el volumen del teléfono. El silencio permanece activo en todas las pestañas.
 
-[Guía ilustrada sin conexión](Guia.html) · [Compilación](#proyecto) · [Resultados por dispositivo](pruebas/1.5.0/Resultados.html) · [Pruebas y límites](VERIFICACION.md)
+**[Descargar Bruma 1.5.0 para Android · APK de prueba, 12,3 MiB](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/Bruma-1.5.0-prueba.apk)**
+
+Android 8 o posterior con WebView compatible · Compilación 9 · [Archivos de la versión](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/tag/v1.5.0)
+
+[Guía ilustrada](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/Bruma-1.5.0-guia.html) · [Vídeo sin audio de 57 segundos](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/Bruma-1.5.0-recorrido.mp4) · [Instalación](#instalación-y-actualización) · [Compilación](#proyecto) · [Pruebas y límites](VERIFICACION.md)
 
 <p align="center">
   <img src="pruebas/1.5.0/lectura.png" alt="El relato La otra orilla en modo de lectura" width="30%">
@@ -22,7 +26,9 @@
 
 La **compilación 9** mantiene por separado la edición de prueba (`app.bruma.browser.prueba`) y la de distribución (`app.bruma.browser`). Cada una tiene su propio almacenamiento.
 
-1. Abre `Bruma-1.5.0-prueba.apk` en Archivos. Si ya tienes **Bruma 1.4 · Prueba** con la misma firma, acepta la actualización sin desinstalar. Si tienes la edición de distribución, aparecerá **Bruma 1.5 · Prueba** como una aplicación independiente. El APK de distribución sin firmar necesita la clave original antes de que pueda actualizar esa instalación.
+El [APK de prueba](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/Bruma-1.5.0-prueba.apk) es el archivo que puedes instalar. El [ZIP de fuentes](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/Bruma-1.5.0-fuentes.zip) incluye el proyecto y las pruebas. Puedes verificar ambos con las [huellas SHA-256](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/SHA256SUMS.txt).
+
+1. Abre `Bruma-1.5.0-prueba.apk` en Archivos. Si ya tienes **Bruma 1.4 · Prueba** con la misma firma, acepta la actualización sin desinstalar. Si tienes la edición de distribución, aparecerá **Bruma 1.5 · Prueba** como una aplicación independiente. La actualización de la edición de distribución requiere la firma original.
 2. Pulsa **Buscar o escribir URL**. Google es el buscador inicial. En **Menú → Ajustes → Buscador** también puedes elegir Brave Search, DuckDuckGo o Bing.
 3. Para recibir los enlaces compatibles de otras aplicaciones, usa **Menú → Ajustes → Navegador predeterminado**. Android te pedirá que confirmes la elección. Algunas aplicaciones siguen usando sus propios navegadores.
 
@@ -119,6 +125,12 @@ La app incluye reglas precompiladas para funcionar sin conexión. Antes de insta
 - **Menú → Ajustes → Borrar datos de navegación** cierra las pestañas y elimina el historial, las direcciones guardadas para restaurar, las excepciones y los datos de sitios. Espera mientras aparece **Preparando borrado**. Una vez guardada la solicitud, la navegación queda bloqueada hasta que termine el borrado, incluso si Android cierra el proceso. Si aparece un error, pulsa **Reintentar borrado**. Se conservan favoritos, accesos rápidos, descargas y contadores normales.
 - El modo privado no oculta el tráfico a los sitios ni al operador de red. Lo que guardes en favoritos, descargues, copies o compartas puede permanecer fuera de la sesión. La app no incorpora servicios propios de analítica, cuentas ni sincronización.
 - Se bloquean las cookies de terceros, el acceso web a cámara, micrófono y ubicación, y los enlaces que intentan abrir reproductores externos. Algunos sitios dependen de estas funciones. Al escribir un dominio sin esquema se usa HTTPS. Las páginas HTTP se marcan en coral. Las descargas se confirman y pasan al gestor de Android sin copiar las cookies de navegación.
+
+## Resultados de la versión
+
+En seis configuraciones de emulador se completaron 486 ejecuciones funcionales y 1.296 comprobaciones de interfaz. En Android 15, 16 y 17 también se realizaron 54 recorridos de lectura con vídeo. El [informe técnico](VERIFICACION.md) explica cómo se contrastaron las señales de audio y qué falta por probar con teléfonos y auriculares físicos.
+
+Para comparar las mediciones por sistema, [descarga los resultados](https://github.com/gustavoamarohidalgo1-ctrl/Bruma1.5.0/releases/download/v1.5.0/Bruma-1.5.0-resultados.zip), descomprime el ZIP y abre `Resultados.html`. Mantén los archivos JSON en la misma carpeta. Si ya tienes el proyecto, puedes abrir la [guía](Guia.html) y los [resultados](pruebas/1.5.0/Resultados.html) sin conexión.
 
 ## Proyecto
 
