@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Bruma</string>
+    <color name="ink">#091420</color>
+    <color name="mint">#82F1DD</color>
+    <color name="icon_bg">#0F2939</color>
+    <style name="BrumaTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:colorAccent">@color/mint</item>
+        <item name="android:textColorPrimary">#F5F9FC</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:soundEffectsEnabled">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

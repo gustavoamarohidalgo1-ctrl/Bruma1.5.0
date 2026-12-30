@@ -1,0 +1,863 @@
+{
+  "android": 17,
+  "accepted": {
+    "first_packet_s": 0.0,
+    "last_packet_s": 72.006,
+    "max_packet_gap_s": 0.122,
+    "decoded_seconds": 71.634,
+    "requested_seconds": 72,
+    "events_s": {
+      "tap": 1.13,
+      "verified": 69.006
+    },
+    "coverage_fraction": 0.9949,
+    "sparse": false,
+    "peak_dbfs": -76.4,
+    "rms_dbfs": -123.0,
+    "samples_per_channel": 3159040,
+    "channels": 2,
+    "signal_dbfs": {
+      "537": -127.1,
+      "730": -126.7,
+      "953": -126.8,
+      "1191": -123.9
+    },
+    "all_samples_zero": false,
+    "pcm_s16": {
+      "first_packet_s": 0.005154,
+      "last_packet_s": 71.998119,
+      "max_packet_gap_s": 0.077,
+      "decoded_seconds": 71.608,
+      "requested_seconds": 72,
+      "events_s": {
+        "tap": 1.13,
+        "verified": 69.006
+      },
+      "coverage_fraction": 0.9946,
+      "sparse": false,
+      "peak_dbfs": -78.3,
+      "rms_dbfs": -122.9,
+      "samples_per_channel": 3157905,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -131.3,
+        "730": -126.4,
+        "953": -128.1,
+        "1191": -126.0
+      },
+      "all_samples_zero": false,
+      "format": "s16le",
+      "rate": 44100,
+      "packets": 6430,
+      "peak_int": 4,
+      "nonzero_samples": 667,
+      "nonzero_by_10ms": {
+        "588": 11,
+        "589": 320,
+        "657": 281,
+        "658": 55
+      }
+    },
+    "zero_clock": true,
+    "package": "app.bruma.browser.prueba",
+    "version": "1.5.0",
+    "version_code": 9,
+    "sha256": "bffa5da737eaa6e88aa828e0cd647129d48d108ba786c4f4264b374942446681",
+    "cold": false,
+    "auto_start": false,
+    "private": false,
+    "secure_window": false,
+    "player": [
+      "running",
+      3.711369,
+      1.001863,
+      3.711366,
+      true,
+      true,
+      "visible",
+      true,
+      0,
+      0,
+      0,
+      1935,
+      true
+    ],
+    "intervals": [
+      {
+        "player": [
+          "running",
+          3.405176,
+          3.602901,
+          3.403985,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          108,
+          true
+        ],
+        "observations": 19,
+        "max_playback_s": [
+          3.405176,
+          3.602901,
+          3.403985
+        ],
+        "advances": [
+          18,
+          18,
+          18
+        ],
+        "elapsed_s": 5.015
+      },
+      {
+        "player": [
+          "running",
+          2.307007,
+          3.193716,
+          2.305689,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          335,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          8,
+          4
+        ],
+        "advances": [
+          36,
+          38,
+          36
+        ],
+        "elapsed_s": 13.004
+      },
+      {
+        "player": [
+          "running",
+          1.205895,
+          2.879012,
+          1.205885,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          563,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          7.993436,
+          4
+        ],
+        "advances": [
+          37,
+          38,
+          37
+        ],
+        "elapsed_s": 21.005
+      },
+      {
+        "player": [
+          "running",
+          0.108087,
+          2.565741,
+          0.108079,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          792,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          8,
+          4
+        ],
+        "advances": [
+          37,
+          38,
+          37
+        ],
+        "elapsed_s": 29.007
+      },
+      {
+        "player": [
+          "running",
+          3.561149,
+          2.249998,
+          3.561145,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          1020,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          7.966869,
+          4
+        ],
+        "advances": [
+          38,
+          38,
+          38
+        ],
+        "elapsed_s": 37.005
+      },
+      {
+        "player": [
+          "running",
+          2.458237,
+          1.935453,
+          2.45823,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          1249,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          8,
+          4
+        ],
+        "advances": [
+          37,
+          38,
+          37
+        ],
+        "elapsed_s": 45.005
+      },
+      {
+        "player": [
+          "running",
+          1.359717,
+          1.624904,
+          1.359709,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          1478,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          7.936553,
+          4
+        ],
+        "advances": [
+          37,
+          38,
+          37
+        ],
+        "elapsed_s": 53.004
+      },
+      {
+        "player": [
+          "running",
+          0.26119,
+          1.313431,
+          0.261178,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          1706,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          8,
+          4
+        ],
+        "advances": [
+          36,
+          38,
+          36
+        ],
+        "elapsed_s": 61.005
+      },
+      {
+        "player": [
+          "running",
+          3.711369,
+          1.001863,
+          3.711366,
+          true,
+          true,
+          "visible",
+          true,
+          0,
+          0,
+          0,
+          1935,
+          true
+        ],
+        "observations": 40,
+        "max_playback_s": [
+          4,
+          7.913033,
+          4
+        ],
+        "advances": [
+          38,
+          38,
+          38
+        ],
+        "elapsed_s": 69.006
+      }
+    ],
+    "observations": 339,
+    "max_playback_s": [
+      4,
+      8,
+      4
+    ]
+  },
+  "incomplete": [],
+  "reference": {
+    "android": 17,
+    "package": "app.bruma.browser.prueba",
+    "sha256": "bffa5da737eaa6e88aa828e0cd647129d48d108ba786c4f4264b374942446681",
+    "incomplete": [],
+    "longClosed": {
+      "first_packet_s": 0.002,
+      "last_packet_s": 71.989,
+      "max_packet_gap_s": 0.036,
+      "decoded_seconds": 71.912,
+      "requested_seconds": 72,
+      "events_s": {
+        "first": 5.043,
+        "last": 69.094
+      },
+      "coverage_fraction": 0.9988,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 3171328,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.010587,
+        "last_packet_s": 71.996222,
+        "max_packet_gap_s": 0.017,
+        "decoded_seconds": 71.924,
+        "requested_seconds": 72,
+        "events_s": {
+          "first": 5.043,
+          "last": 69.094
+        },
+        "coverage_fraction": 0.9989,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 3171828,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 6364,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "checks_s": [
+        5.043,
+        13.056,
+        21.055,
+        29.037,
+        37.042,
+        45.044,
+        53.044,
+        61.039,
+        69.094
+      ],
+      "static": false
+    },
+    "longStatic": {
+      "first_packet_s": 0.007,
+      "last_packet_s": 71.992,
+      "max_packet_gap_s": 0.079,
+      "decoded_seconds": 71.703,
+      "requested_seconds": 72,
+      "events_s": {
+        "first": 5.044,
+        "last": 69.047
+      },
+      "coverage_fraction": 0.9959,
+      "sparse": false,
+      "peak_dbfs": -76.7,
+      "rms_dbfs": -121.5,
+      "samples_per_channel": 3162112,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -126.6,
+        "730": -127.9,
+        "953": -127.2,
+        "1191": -122.1
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.002983,
+        "last_packet_s": 71.993628,
+        "max_packet_gap_s": 0.038,
+        "decoded_seconds": 71.724,
+        "requested_seconds": 72,
+        "events_s": {
+          "first": 5.044,
+          "last": 69.047
+        },
+        "coverage_fraction": 0.9962,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -121.5,
+        "samples_per_channel": 3163009,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -128.8,
+          "730": -128.8,
+          "953": -128.6,
+          "1191": -122.9
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 6343,
+        "peak_int": 4,
+        "nonzero_samples": 1095,
+        "nonzero_by_10ms": {
+          "23": 59,
+          "33": 44,
+          "77": 52,
+          "2441": 193,
+          "2442": 87,
+          "2446": 55,
+          "2464": 54,
+          "3041": 172,
+          "3042": 217,
+          "3047": 47,
+          "3048": 12,
+          "3050": 54,
+          "3084": 38,
+          "3111": 11
+        }
+      },
+      "zero_clock": true,
+      "checks_s": [
+        5.044,
+        13.048,
+        21.036,
+        29.04,
+        37.043,
+        45.056,
+        53.045,
+        61.05,
+        69.047
+      ],
+      "static": true
+    }
+  },
+  "repeats": [
+    {
+      "first_packet_s": 0.002,
+      "last_packet_s": 71.986,
+      "max_packet_gap_s": 0.091,
+      "decoded_seconds": 71.703,
+      "requested_seconds": 72,
+      "events_s": {
+        "tap": 1.123,
+        "verified": 69.006
+      },
+      "coverage_fraction": 0.9959,
+      "sparse": false,
+      "peak_dbfs": -76.9,
+      "rms_dbfs": -125.7,
+      "samples_per_channel": 3162112,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -129.0,
+        "730": -129.6,
+        "953": -128.5,
+        "1191": -125.5
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.006577,
+        "last_packet_s": 71.99168,
+        "max_packet_gap_s": 0.081,
+        "decoded_seconds": 71.744,
+        "requested_seconds": 72,
+        "events_s": {
+          "tap": 1.123,
+          "verified": 69.006
+        },
+        "coverage_fraction": 0.9964,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -125.6,
+        "samples_per_channel": 3163921,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -130.0,
+          "730": -129.0,
+          "953": -129.4,
+          "1191": -126.6
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 6494,
+        "peak_int": 4,
+        "nonzero_samples": 394,
+        "nonzero_by_10ms": {
+          "5897": 148,
+          "5898": 189,
+          "6001": 57
+        }
+      },
+      "zero_clock": true,
+      "package": "app.bruma.browser.prueba",
+      "version": "1.5.0",
+      "version_code": 9,
+      "sha256": "bffa5da737eaa6e88aa828e0cd647129d48d108ba786c4f4264b374942446681",
+      "cold": false,
+      "auto_start": false,
+      "private": false,
+      "secure_window": false,
+      "player": [
+        "running",
+        3.705873,
+        1.116008,
+        3.705883,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        1932,
+        true
+      ],
+      "intervals": [
+        {
+          "player": [
+            "running",
+            3.404318,
+            3.602042,
+            3.404306,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            108,
+            true
+          ],
+          "observations": 19,
+          "max_playback_s": [
+            3.404318,
+            3.602042,
+            3.404306
+          ],
+          "advances": [
+            18,
+            18,
+            18
+          ],
+          "elapsed_s": 5.01
+        },
+        {
+          "player": [
+            "running",
+            2.30026,
+            3.287351,
+            2.300254,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            337,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            8,
+            4
+          ],
+          "advances": [
+            37,
+            38,
+            37
+          ],
+          "elapsed_s": 13.006
+        },
+        {
+          "player": [
+            "running",
+            1.202077,
+            2.977958,
+            1.202069,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            563,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            8,
+            4
+          ],
+          "advances": [
+            37,
+            38,
+            37
+          ],
+          "elapsed_s": 21.007
+        },
+        {
+          "player": [
+            "running",
+            0.103365,
+            2.663861,
+            0.103378,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            792,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            7.977892,
+            4
+          ],
+          "advances": [
+            37,
+            38,
+            37
+          ],
+          "elapsed_s": 29.007
+        },
+        {
+          "player": [
+            "running",
+            3.552655,
+            2.35543,
+            3.552671,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            1019,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            8,
+            4
+          ],
+          "advances": [
+            38,
+            38,
+            38
+          ],
+          "elapsed_s": 37.004
+        },
+        {
+          "player": [
+            "running",
+            2.452827,
+            2.043861,
+            2.452911,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            1247,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            7.955499,
+            4
+          ],
+          "advances": [
+            37,
+            38,
+            37
+          ],
+          "elapsed_s": 45.004
+        },
+        {
+          "player": [
+            "running",
+            1.354107,
+            1.73426,
+            1.354122,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            1476,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            8,
+            4
+          ],
+          "advances": [
+            37,
+            38,
+            37
+          ],
+          "elapsed_s": 53.006
+        },
+        {
+          "player": [
+            "running",
+            0.252726,
+            1.425619,
+            0.252742,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            1703,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            7.930833,
+            4
+          ],
+          "advances": [
+            37,
+            38,
+            37
+          ],
+          "elapsed_s": 61.004
+        },
+        {
+          "player": [
+            "running",
+            3.705873,
+            1.116008,
+            3.705883,
+            true,
+            true,
+            "visible",
+            true,
+            0,
+            0,
+            0,
+            1932,
+            true
+          ],
+          "observations": 40,
+          "max_playback_s": [
+            4,
+            8,
+            4
+          ],
+          "advances": [
+            38,
+            38,
+            38
+          ],
+          "elapsed_s": 69.006
+        }
+      ],
+      "observations": 339,
+      "max_playback_s": [
+        4,
+        8,
+        4
+      ]
+    }
+  ]
+}

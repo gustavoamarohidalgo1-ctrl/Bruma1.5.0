@@ -1,0 +1,150 @@
+{
+  "flags": [
+    "--offline",
+    "--no-daemon",
+    "--no-configuration-cache",
+    "--no-build-cache",
+    "--max-workers=3"
+  ],
+  "sources": 80,
+  "dependency_report_sha256": "8f1037ecbfb444ea76f5c52f6808339ab04248fcc92c22224339d4094947af2d",
+  "artifacts": [
+    {
+      "apk": "prueba/app-prueba.apk",
+      "sha256": "3308b6f8bd87cf4a7da71a484e9ce85718139534dce6a689ba845661fe0aa128",
+      "entries": 61,
+      "payload_sha256": "f52db6aad14d69d009619ad129b3bbfce37c7ede6644204137d2f46d30ad0234"
+    },
+    {
+      "apk": "release/app-release-unsigned.apk",
+      "sha256": "deae83efa06fab439df310d5280b22324a3a9946b51e4da62457101225b93d01",
+      "entries": 61,
+      "payload_sha256": "63172a23335e871566183d560c49feb825278ea4127d24fae2cdc652f798c978"
+    },
+    {
+      "apk": "debug/app-debug.apk",
+      "sha256": "13d6d84806778b3c21f7ff2fb94ec6bbdaaedf3f6bbc46155845103c4844d0f0",
+      "entries": 97,
+      "payload_sha256": "a7a287887b3071381e43ba60cdd01f305c61beb13535a50ef237b42ae7ed92b3"
+    },
+    {
+      "apk": "androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "db01d0b71525cd4a97f57aaccd7b1d7f703cbf3d23fe9bdc7e2ae5afd168a226",
+      "entries": 12,
+      "payload_sha256": "8f2e6ec32979600e9b0d47e4632d3421fb8bb4aaf8fd8c1e1d6c75586d6e7131"
+    }
+  ],
+  "builds": [
+    {
+      "gradle_tasks_executed": 194,
+      "artifacts": [
+        {
+          "apk": "prueba/app-prueba.apk",
+          "sha256": "4df95bbc8b2cc3715a131416b50a96bf144ba07edf9c1ede79891531d3718cf6",
+          "payload_sha256": "f52db6aad14d69d009619ad129b3bbfce37c7ede6644204137d2f46d30ad0234",
+          "bytes": 12905296,
+          "all_entries_identical": true,
+          "identical_bytes": false,
+          "certificate_sha256": "45517803615814af70b686d7a30cb2d01da4d693c3fe4b83a38a80e22bd94805",
+          "signature_v2": true,
+          "dependency_report_sha256": "8f1037ecbfb444ea76f5c52f6808339ab04248fcc92c22224339d4094947af2d",
+          "sdk_dependency_data_bytes": 2633,
+          "sdk_dependency_data_offset": 12897542,
+          "sdk_dependency_data_sha256": "7ef496ac209cb026a749dce7a88174012cc09fc13b944d84600e115bb3c7e2ef",
+          "identical_outside_dependency_data": true,
+          "changed_bytes": 2613
+        },
+        {
+          "apk": "release/app-release-unsigned.apk",
+          "sha256": "deae83efa06fab439df310d5280b22324a3a9946b51e4da62457101225b93d01",
+          "payload_sha256": "63172a23335e871566183d560c49feb825278ea4127d24fae2cdc652f798c978",
+          "bytes": 12901184,
+          "all_entries_identical": true,
+          "identical_bytes": true
+        },
+        {
+          "apk": "debug/app-debug.apk",
+          "sha256": "03b319654d50fd0426dc544686572397086b4fef9ffd42176b8764ca4b5df80c",
+          "payload_sha256": "a7a287887b3071381e43ba60cdd01f305c61beb13535a50ef237b42ae7ed92b3",
+          "bytes": 15907227,
+          "all_entries_identical": true,
+          "identical_bytes": false
+        },
+        {
+          "apk": "androidTest/debug/app-debug-androidTest.apk",
+          "sha256": "ea0bdd8fecfab746b2e95aa096bebcf414ec067a5a33e81dcb9c0efa9e99bb34",
+          "payload_sha256": "8f2e6ec32979600e9b0d47e4632d3421fb8bb4aaf8fd8c1e1d6c75586d6e7131",
+          "bytes": 1995572,
+          "all_entries_identical": true,
+          "identical_bytes": false
+        }
+      ],
+      "units": {
+        "debug": 20,
+        "release": 20,
+        "prueba": 20
+      },
+      "lint": {
+        "debug": "No issues found.",
+        "release": "No issues found.",
+        "prueba": "No issues found."
+      }
+    },
+    {
+      "gradle_tasks_executed": 194,
+      "artifacts": [
+        {
+          "apk": "prueba/app-prueba.apk",
+          "sha256": "77638df327c9b0b5a887bc4d381c12e01658672c9429af8b4fc7f15e1681518c",
+          "payload_sha256": "f52db6aad14d69d009619ad129b3bbfce37c7ede6644204137d2f46d30ad0234",
+          "bytes": 12905296,
+          "all_entries_identical": true,
+          "identical_bytes": false,
+          "certificate_sha256": "45517803615814af70b686d7a30cb2d01da4d693c3fe4b83a38a80e22bd94805",
+          "signature_v2": true,
+          "dependency_report_sha256": "8f1037ecbfb444ea76f5c52f6808339ab04248fcc92c22224339d4094947af2d",
+          "sdk_dependency_data_bytes": 2633,
+          "sdk_dependency_data_offset": 12897542,
+          "sdk_dependency_data_sha256": "3c5a2bec84e76642493add3c185d11666026e582e63ecd17082d848bcd17914a",
+          "identical_outside_dependency_data": true,
+          "changed_bytes": 2613
+        },
+        {
+          "apk": "release/app-release-unsigned.apk",
+          "sha256": "deae83efa06fab439df310d5280b22324a3a9946b51e4da62457101225b93d01",
+          "payload_sha256": "63172a23335e871566183d560c49feb825278ea4127d24fae2cdc652f798c978",
+          "bytes": 12901184,
+          "all_entries_identical": true,
+          "identical_bytes": true
+        },
+        {
+          "apk": "debug/app-debug.apk",
+          "sha256": "03b319654d50fd0426dc544686572397086b4fef9ffd42176b8764ca4b5df80c",
+          "payload_sha256": "a7a287887b3071381e43ba60cdd01f305c61beb13535a50ef237b42ae7ed92b3",
+          "bytes": 15907227,
+          "all_entries_identical": true,
+          "identical_bytes": false
+        },
+        {
+          "apk": "androidTest/debug/app-debug-androidTest.apk",
+          "sha256": "ea0bdd8fecfab746b2e95aa096bebcf414ec067a5a33e81dcb9c0efa9e99bb34",
+          "payload_sha256": "8f2e6ec32979600e9b0d47e4632d3421fb8bb4aaf8fd8c1e1d6c75586d6e7131",
+          "bytes": 1995572,
+          "all_entries_identical": true,
+          "identical_bytes": false
+        }
+      ],
+      "units": {
+        "debug": 20,
+        "release": 20,
+        "prueba": 20
+      },
+      "lint": {
+        "debug": "No issues found.",
+        "release": "No issues found.",
+        "prueba": "No issues found."
+      }
+    }
+  ],
+  "sdk_dependency_data_sha256": "9fa7362f7d3338b4e1dd526dd9146097c4992b4911811d901b676091ca994730"
+}

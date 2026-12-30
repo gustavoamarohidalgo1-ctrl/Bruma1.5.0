@@ -1,0 +1,47 @@
+{
+  "version": "1.3.1",
+  "version_code": 7,
+  "package": "app.bruma.browser",
+  "sha256": "eda14009459e0175e4fd9ead4f3ec5c64724c3feb51f29c460fae42ba003b69a",
+  "certificate_sha256": "598badaebc7bca7a1d604abb3e48ab9857203185437c61fa638d13c11aaf302c",
+  "signature_v2": true,
+  "bytes": 12874312,
+  "min_sdk": 26,
+  "target_sdk": 36,
+  "permissions": [
+    "android.permission.INTERNET",
+    "app.bruma.browser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "update_from": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+  "zipalign_16k": true,
+  "elf_load_alignments": {
+    "arm64-v8a": [
+      16384,
+      16384,
+      16384
+    ],
+    "armeabi-v7a": [
+      16384,
+      16384,
+      16384
+    ],
+    "x86_64": [
+      16384,
+      16384,
+      16384
+    ]
+  },
+  "native_mute": {
+    "writes": 1,
+    "checks": 2,
+    "constant_true": true
+  },
+  "silence_js_sha256": "4bf6c51a5f605aa67397b12aba37625072947a48c6c6334701aead80b39af4e9",
+  "lists": {
+    "easylist": "202612291604",
+    "easylistspanish": "202612291632",
+    "easyprivacy": "202612291604"
+  },
+  "old_toolbar_audio_labels_absent": true,
+  "archive_entries": 60
+}

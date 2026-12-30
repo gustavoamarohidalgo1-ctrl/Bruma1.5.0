@@ -1,0 +1,162 @@
+{
+  "android": 17,
+  "provider": "Current WebView package (name, version): (com.android.webview, 149.0.7827.5)",
+  "sha256": "eda14009459e0175e4fd9ead4f3ec5c64724c3feb51f29c460fae42ba003b69a",
+  "earlier_sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+  "checks": {
+    "anterior": {
+      "viewport": 864,
+      "fields": 4,
+      "old_audio_target": true,
+      "shield": [
+        25,
+        68,
+        129,
+        176
+      ],
+      "editor": [
+        129,
+        68,
+        636,
+        176
+      ],
+      "reload": [
+        636,
+        68,
+        735,
+        176
+      ],
+      "address_width": 507
+    },
+    "normal": {
+      "viewport": 864,
+      "fields": 3,
+      "old_audio_target": false,
+      "shield": [
+        25,
+        68,
+        129,
+        176
+      ],
+      "editor": [
+        129,
+        68,
+        735,
+        176
+      ],
+      "reload": [
+        735,
+        68,
+        834,
+        176
+      ],
+      "address_width": 606
+    },
+    "recarga": {
+      "viewport": 864,
+      "fields": 3,
+      "old_audio_target": false,
+      "shield": [
+        25,
+        68,
+        129,
+        176
+      ],
+      "editor": [
+        129,
+        68,
+        735,
+        176
+      ],
+      "reload": [
+        735,
+        68,
+        834,
+        176
+      ],
+      "address_width": 606
+    },
+    "edicion": {
+      "viewport": 864,
+      "fields": 3,
+      "old_audio_target": false,
+      "shield": [
+        25,
+        68,
+        129,
+        176
+      ],
+      "editor": [
+        129,
+        68,
+        735,
+        176
+      ],
+      "reload": [
+        735,
+        68,
+        834,
+        176
+      ],
+      "address_width": 606
+    },
+    "estrecha": {
+      "viewport": 720,
+      "fields": 3,
+      "old_audio_target": false,
+      "shield": [
+        25,
+        68,
+        129,
+        176
+      ],
+      "editor": [
+        129,
+        68,
+        591,
+        176
+      ],
+      "reload": [
+        591,
+        68,
+        690,
+        176
+      ],
+      "address_width": 462
+    },
+    "restaurada": {
+      "viewport": 864,
+      "fields": 3,
+      "old_audio_target": false,
+      "shield": [
+        25,
+        68,
+        129,
+        176
+      ],
+      "editor": [
+        129,
+        68,
+        735,
+        176
+      ],
+      "reload": [
+        735,
+        68,
+        834,
+        176
+      ],
+      "address_width": 606
+    }
+  },
+  "restored": true,
+  "actions": [
+    "Recargar",
+    "Editar dirección",
+    "Protección del sitio"
+  ],
+  "silence": [
+    "1 de 1",
+    "1 de 1"
+  ]
+}

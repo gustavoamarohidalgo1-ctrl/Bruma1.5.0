@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Bruma 1.5.0 · Pruebas de silencio y navegación</title>
+<style>
+@font-face{font-family:Manrope;font-weight:200 800;src:url("data:font/ttf;base64,@@FONT@@") format("truetype");font-display:swap}
+:root{color-scheme:light dark;--bg:#f6fafb;--fg:#102938;--dim:#3d5664;--link:#056459;--line:#ccdcdf;--tint:#e4f2f0;--signal:#11776c;--gap:#a82d10}
+@media(prefers-color-scheme:dark){
+:root{--bg:#091420;--fg:#f3f9fc;--dim:#b9cedc;--link:#85efdb;--line:#284251;--tint:#132b36;--signal:#64ccbe;--gap:#ff997f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:500 16px/1.65 Manrope,system-ui,sans-serif}
+header,main,footer{width:min(900px,calc(100% - 72px));margin:auto}
+header,.brand,.platform,nav,.legend,#switch{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+header,.platform{justify-content:space-between}
+header{font-weight:680;color:var(--dim);font-size:14px;border-bottom:1px solid var(--line);padding:20px 0}
+.brand{color:var(--fg);font-size:24px;font-weight:790;letter-spacing:-.045em;gap:6px}
+.brand svg{width:42px;height:42px;background:#0b202b;border-radius:14px}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(35px,5vw,59px);font-weight:790;line-height:1.1;letter-spacing:-.051em;max-width:13em}
+h1 em{color:var(--link);font-style:normal;white-space:nowrap}
+h2{font-size:clamp(22px,3.1vw,28px);font-weight:775;line-height:1.24;letter-spacing:-.035em}
+p{max-width:76ch;color:var(--dim);text-wrap:pretty}
+p+p,h2+p{margin-top:12px}
+strong,b{color:var(--fg);font-weight:740}
+.intro{padding:clamp(28px,6vw,60px) 0 24px}
+.intro p{font-size:clamp(16px,2vw,18px);margin-top:17px;max-width:66ch}
+.counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:26px 0 0;gap:14px}
+.counts div{display:flex;flex-direction:column-reverse;justify-content:end;gap:6px;padding-left:20px;border-left:1px solid var(--line)}
+.counts div:first-child{padding:0;border:0}.counts dd{margin:0;font-size:clamp(28px,4vw,38px);line-height:1.12;font-weight:760;color:var(--link);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.counts dt,.intro .scope{font-size:14px;line-height:1.42;color:var(--dim)}
+.counts dt{font-weight:690}.intro .scope{max-width:76ch}
+#switch{gap:8px;padding:0 0 24px}button{font:700 15px/1.35 Manrope,system-ui,sans-serif;min-height:46px;padding:8px 24px;border-radius:40px;color:var(--fg);background:transparent;border:1px solid var(--line);cursor:pointer}
+button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button:hover{border-color:var(--link)}
+a,summary{font-weight:710;color:var(--link);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--link);outline-offset:4px}
+article h2.platform{color:var(--link);padding:16px 0;font-size:21px;letter-spacing:-.025em;border-block:1px solid var(--line)}
+.platform span{font-size:14px;letter-spacing:normal;color:var(--dim);font-weight:600}
+section{padding:32px 0 34px;border-bottom:1px solid var(--line);break-inside:avoid}
+.wide{margin:20px 0 14px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:right;line-height:1.38}
+th:first-child,tbody th{text-align:left}
+.times thead tr+tr th{text-align:right}.times th[colspan]{text-align:center}
+td{white-space:nowrap}tbody th{font-weight:630}
+thead{background:var(--tint);font-size:14px}
+caption,figcaption{font-size:15px;font-weight:730;text-align:left;line-height:1.4}
+caption{padding-bottom:10px}
+tbody tr:last-child td,.times td:nth-child(3){font-weight:740;color:var(--link)}
+.times tbody tr:last-child td:not(:nth-child(3)){font-weight:500;color:var(--fg)}
+td:last-child,th:last-child{padding-right:12px}
+.note,details,footer{font-size:14px}
+details{margin:10px 0}details[open]{padding-bottom:12px}summary{cursor:pointer;padding:10px 0;min-height:44px}
+figure{margin:23px 0 18px}
+.legend{gap:18px;color:var(--dim);font-size:13px;margin:8px 0 15px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend span::before{content:"";display:inline-block;background:var(--signal);width:15px;height:9px;border-radius:3px}
+.legend span+span::before{background:var(--gap)}
+.timeline{display:grid;grid-template-columns:202px 1fr 65px;gap:16px;align-items:center;min-height:35px;font-size:14px}
+.track{height:10px;background:var(--line);border-radius:3px;position:relative;overflow:hidden}
+.track div{background:var(--signal);height:100%}
+.track i{display:block;min-width:1px;position:absolute;top:0;height:100%;background:var(--gap)}
+.timeline strong{text-align:right;font-variant-numeric:tabular-nums}
+.ticks{margin:5px 81px 0 218px;display:flex;justify-content:space-between;color:var(--dim);font-size:12px}
+nav{gap:0 26px;margin-top:10px}nav a{display:inline-flex;align-items:center;min-height:44px}
+footer{padding:35px 0 48px}
+footer h2{font-size:20px}
+[hidden]{display:none!important}
+@media(max-width:700px){
+header,main,footer{width:calc(100% - 38px)}
+header{font-size:12px;gap:5px;padding:15px 0}.brand{font-size:20px}.brand svg{width:34px;height:34px}
+#switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+button{font-size:clamp(12px,3.3vw,15px);padding-inline:0}
+article h2.platform{display:block}.platform span{display:block;font-size:13px;margin-top:6px;line-height:1.6}
+.timeline{grid-template-columns:1fr auto;gap:3px 7px;margin:13px 0}
+.track{grid-area:2 / 1 / auto / 3}
+.ticks{margin:4px 0 0}
+thead{font-size:12px}table{font-size:13px}
+th,td,th:last-child,td:last-child{padding:9px 5px}
+}
+@media(max-width:480px){
+body{font-size:15px}section{padding:25px 0}
+.counts{gap:6px}.counts div{padding-left:8px}.counts dt{font-size:clamp(11px,3.35vw,13px);hyphens:auto;overflow-wrap:anywhere}
+.intro .scope{font-size:13px}
+table:not(.times){table-layout:fixed;font-size:clamp(12px,3.25vw,14px)}
+table:not(.times) td{white-space:normal;overflow-wrap:normal}
+table:not(.times) th,table:not(.times) td{overflow-wrap:anywhere;hyphens:auto;padding-inline:3px}
+table:not(.times) th[scope=row]{width:29%}
+table.times{font-size:clamp(11.5px,3vw,14px)}
+.times th,.times td{padding:9px 2px}
+.times thead{font-size:11.5px}
+}
+@media print{
+:root{color-scheme:light;--bg:white;--fg:#112532;--dim:#253c4a;--link:#085d53;--line:#c0d2d4;--tint:#e4f2f0;--signal:#137367;--gap:#ac2b0c}
+body{font-size:11pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header,main,footer{width:100%}#switch,nav{display:none!important}
+summary{list-style:none;padding:4px 0;min-height:0}details{break-inside:avoid}
+article[hidden],details::details-content{content-visibility:visible!important}
+h1,h2,h3,caption,summary{break-after:avoid}
+section{break-inside:auto}figure,table,.wide{break-inside:avoid}
+p{orphans:3;widows:3}
+article[hidden]{display:block!important}article+article{break-before:page}
+h1{font-size:30pt}h2{font-size:16pt}.intro{padding:16pt 0}section{padding:18pt 0}
+td,th{padding:5pt}.wide{overflow:visible}
+}
+</style>
+</head>
+<body>
+<header><div class="brand">@@LOGO@@</div><span>1.5.0 · Compilación 9</span></header>
+<main>
+<div class="intro">
+  <h1>Cómo medimos <em>el silencio</em></h1>
+  <p>Medimos la salida de audio de Android al leer, reproducir y pausar un vídeo. También probamos si Bruma interrumpe a otra aplicación.</p>
+  @@OVERVIEW@@
+</div>
+<div id="switch" role="group" aria-label="Versión del emulador" hidden>@@BUTTONS@@</div>
+<div id="reports">@@REPORTS@@</div>
+</main>
+<footer>
+<h2>Alcance de los ensayos</h2>
+<p>En Android 11 con WebView 83 faltaba la protección necesaria. Bruma detuvo dos intentos y
+el servidor registró cero peticiones del navegador. El control de red sí llegó.</p>
+<p>Al actualizar solo WebView a 145 en ese emulador, el mismo APK abrió el artículo, recorrió dos coincidencias
+y comprobó ambas capas de silencio. En modo privado la ventana conservó la protección contra capturas.</p>
+<p>En la primera pasada de Android 17 con WebView 145 de AOSP, la página inicial del ensayo de ventanas
+agotó el tiempo de espera. Después de comprobar el acceso local, el caso pasó seis veces por separado
+y se repitió la batería completa. El registro AOSP conserva la incidencia. Los totales corresponden a las pasadas completas aprobadas.</p>
+<p>Los resultados corresponden a emuladores ARM64 y contenido local. No certifican altavoces ni
+auriculares físicos. En Android 17 repetimos las pruebas funcionales y de interfaz con WebView 145 de Google y de AOSP.
+La edición de prueba conserva la firma de 1.4.0. El ensayo de distribución usó un certificado temporal.
+Para actualizar la instalación de distribución hace falta la clave original.</p>
+<nav aria-label="Comprobaciones generales">
+  <a href="android-11.json">WebView antiguo</a><a href="android-11-actualizado.json">WebView actualizado</a><a href="android-17-google.json">Google 145</a><a href="android-17-aosp.json">AOSP 145</a><a href="apk.json">APK de prueba</a>
+  <a href="compilacion.json">Compilación</a><a href="reconstruccion.json">Reconstrucciones</a><a href="sin-firmar.json">Distribución sin firmar</a>
+</nav>
+</footer>
+<script>
+(() => {
+  const group = document.getElementById("switch");
+  const buttons = Array.from(group.querySelectorAll("button"));
+  const panels = buttons.map(b => document.getElementById(b.getAttribute("aria-controls")));
+  const hashes = panels.map(p => '#android-' + p.id.split('-').pop());
+  function choose(index, update = false) {
+    buttons.forEach((b, i) => {
+      b.setAttribute("aria-pressed", String(i === index));
+      panels[i].hidden = i !== index;
+    });
+    if (update && location.hash !== hashes[index]) {
+      try { history.replaceState(null, '', hashes[index]); } catch (_) { location.hash = hashes[index]; }
+    }
+  }
+  function fromURL() { choose(Math.max(0, hashes.indexOf(location.hash))); }
+  buttons.forEach((button, i) => {
+    button.addEventListener("click", () => choose(i, true));
+    button.addEventListener("keydown", event => {
+      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      const n = buttons.length;
+      const index = {ArrowLeft:(i+n-1)%n, ArrowRight:(i+1)%n, Home:0, End:n-1}[event.key];
+      if (index === undefined) return;
+      event.preventDefault();
+      buttons[index].focus();
+      choose(index, true);
+    });
+  });
+  window.addEventListener('hashchange', fromURL);
+  let closed;
+  window.addEventListener('beforeprint', () => {
+    if (closed) return;
+    closed = Array.from(document.querySelectorAll('details:not([open])'));
+    closed.forEach(item => { item.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    if (closed) closed.forEach(item => { item.open = false; });
+    closed = null;
+  });
+  fromURL();
+  group.hidden = buttons.length === 1;
+})();
+</script>
+<!--
+@@LICENCE@@
+-->
+</body>
+</html>

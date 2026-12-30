@@ -1,0 +1,9 @@
+# La guía contiene las capturas y la tipografía para leerla sin conexión.
+/Guia.html linguist-documentation=true -diff
+
+# Conserva los binarios y los archivos de reglas tal como se compilaron.
+*.so binary
+*.jar binary
+*.dat binary
+*.ttf binary
+*.png binary

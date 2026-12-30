@@ -1,0 +1,1926 @@
+{
+  "android": "17",
+  "api": 37,
+  "abi": "arm64-v8a",
+  "provider": "Current WebView package (name, version): (com.android.webview, 145.0.7632.218)",
+  "functional": {
+    "passed": 81,
+    "failed": 0,
+    "tests": [
+      "BrowserTest.newWindowPopupAndRedirectRemainSilent",
+      "BrowserTest.privateModeHasItsOwnCookiesAndAudioGuard",
+      "BrowserTest.intentAndBlockedSchemes",
+      "BrowserTest.privateSelectorAndSessionAreProtected",
+      "BrowserTest.restoreAndFreezeCheckEachSurface",
+      "BrowserTest.engineAndCosmeticsAreAvailableOffline",
+      "BrowserTest.nativeFactoryIsMutedBeforeAnyDocument",
+      "BrowserTest.audioGuardsInDocumentAndFrame",
+      "BrowserTest.historyNavigationKeepsNativeMute",
+      "CaptionTest.respectsLanguageAlreadyInUseAndReturnsToIt",
+      "CaptionTest.invalidatesChangedPlayerSourceTrackOrDocument",
+      "CaptionTest.onlyUserChoiceLoadsTextAndUndoKeepsPlayback",
+      "CaptionTest.privateCaptionChoiceIsConfinedAndQuiet",
+      "CaptionTest.handlesMissingAmbiguousFailedEmptyAndDynamicTracks",
+      "CaptionTest.cancelOrBackgroundReleasesInFlightTrack",
+      "FilterCacheTest.failedActivationInterruptedWriteAndRenameRetainTheLastGoodVersion",
+      "InterfaceTest.readableActionsAndNoInterfaceSound",
+      "NavigationTest.firstExternalFileDoesNotBecomeRestorableOrReopenAfterCancel",
+      "NavigationTest.connectionFailureIsNotAnEndlessDocumentCheck",
+      "NavigationTest.earlyReplaceStateFinishesTheActualDocument",
+      "NavigationTest.firstVisitAndSameUrlCancelNeverStoreTheAttempt",
+      "NavigationTest.previousDocumentKeepsItsPolicyWhileAnotherOriginLoads",
+      "NavigationTest.downloadsAndEmptyResponsesPreserveTheLivePage",
+      "NavigationTest.delayedFinishHistoryRedirectAndHashKeepTheirOwnState",
+      "NavigationTest.historyOnlyRecordsStablePathsOfNormalPages",
+      "PersistenceTest.queuedSessionCannotResurrectDuringWipeAndRecreation",
+      "PersistenceTest.pressureDropsPreviewsWithoutClosingAnyTab",
+      "PersistenceTest.turningOffRestorationInvalidatesEvenTheLargestSnapshot",
+      "PersistenceTest.libraryRetainsNewestThousandOnTiesAndPaginatesAllBookmarks",
+      "PersistenceTest.failedAcceptanceOrFinalWriteStaysBlockedUntilConfirmedRetry",
+      "PrivateStorageTest.wipesTwoOriginsWithOnlyWorkersOrCacheAndRestoresTheNetworkSettings",
+      "PrivateStorageTest.retiredProfileHasNoCookiesLocalStorageDatabasesCachesOrWorkers",
+      "ReadingTest.linksRequireAChoiceAndStayInsideThePrivateProfile",
+      "ReadingTest.preferencesPersistInNormalAndAreTransientInPrivate",
+      "ReadingTest.longIndexCreatesOnlyVisibleRowsAndASectionJumpStillWorks",
+      "ReadingTest.returnsToTheSameDocumentWithScrollFormsAndPlaybackUntouched",
+      "ReadingTest.keyboardFocusCannotEscapeThroughTheArticleOrTheActivePanel",
+      "ReadingTest.fontFacesAreReusableWithoutSharingViewStateOrChangingMetrics",
+      "ReadingTest.backgroundReturnRechecksGuardAndKeepsPrivateWindowSecure",
+      "ReadingTest.missingAmbiguousLengthAndModalAreExplainedWithoutLeaving",
+      "ReadingTest.requestCannotCrossDismissalReloadOrTabChange",
+      "ReadingTest.decoderRejectsMismatchedTruncatedOrOutOfBoundsResults",
+      "ReadingTest.onlyVisibleProseAndSafeLinksAreReturned",
+      "ReadingTest.tappingAnInlineLinkOpensOnlyTheNativeConfirmation",
+      "ReadingTest.sectionsAndTemporaryPositionAreScopedToOneDocument",
+      "ReadingTest.readerDoesNotSuspendTheWatchdogOnAnIdlePage",
+      "ReadingTest.findOnlySearchesLocalTextAndRestoresItsPosition",
+      "ReliabilityTest.neverRestoresTruncatedUrlsAndPreservesOldIndices",
+      "ReliabilityTest.coldAndWarmExternalLinksAtTabLimitDoNotDiscardAnything",
+      "ReliabilityTest.disabledHistoryDoesNotOfferOldSuggestionsOrSaveNewVisits",
+      "ReliabilityTest.lastPrivateTabClearsSessionAndTracksProfileUntilDeletion",
+      "ReliabilityTest.coldIntentReusesMatchingRestoredTabEvenWhenFull",
+      "ReliabilityTest.cancellingSlowNavigationNeverSavesUncommittedDestination",
+      "ReliabilityTest.homeAndDesktopSurviveRecreationAndDraftSurvivesRotation",
+      "ReliabilityTest.verifyMuteDetectsAndRepairsALostFlag",
+      "ReliabilityTest.rapidNavigationSupersedesSlowDocumentAndKeepsBackStack",
+      "ReliabilityTest.watchdogCoversBackgroundTabsWhileVisible",
+      "ReliabilityTest.confirmedWipeRemovesCookiesStorageHistoryAndRestoredTabs",
+      "ShieldsTest.lateMutationsAndLargeDomSurviveRouteChanges",
+      "ShieldsTest.automaticAndScriptedWindowsNeverReceiveATransport",
+      "ShieldsTest.realSiteControlsReloadIndependentlyAndLegacyKeepsTrackingBlocked",
+      "ShieldsTest.stalledListDoesNotBlockAnotherDownloadOrDuplicateRequests",
+      "ShieldsTest.oneBrokenPublisherNeverInvalidatesHealthySiblings",
+      "ShieldsTest.fourCombinationsAndCosmeticLimitsWithPackagedLists",
+      "ShieldsTest.workerIsCountedOnceAndNotAttributedToOpenTab",
+      "SilenceTest.addressBarUsesTheFullRowAndKeepsAllTabsMuted",
+      "SilenceTest.checksStrictPolicyAndTopLevelMedia",
+      "SilenceTest.guardsNestedSrcdocAndBlobPlayers",
+      "SilenceTest.discardsAViewWithoutTheDocumentGuard",
+      "SilenceTest.blocksSpeechVibrationAndSwitchingOutputs",
+      "SilenceTest.reroutingPreservesWebAudioConnectionsAndOfflineRendering",
+      "SilenceTest.protectsEarlyDetachedClonedAndShadowPlayers",
+      "SilenceTest.sameUrlReloadAndHistoryRequireNewChecks",
+      "SilenceTest.protectsNewEmptyFramesBeforeTheirFirstNavigation",
+      "SilenceTest.checkButtonRepairsSettingsAndDoesNotChangeDeviceVolume",
+      "SilenceTest.expiresOnlyTheCurrentUnansweredCheck",
+      "VideoPauseTest.oneShotPreservesCaptionPositionAndOnlyTheUserResumes",
+      "VideoPauseTest.readerAndSilentVideoCanCoexistWithoutAnImplicitPause",
+      "VideoPauseTest.ignoresOtherTabsFramesAndAudioElements",
+      "VideoPauseTest.pausesBothVideosInPrivateWithNoTransportOrVolumeChange",
+      "VideoPauseTest.cancelBeforeDispatchCannotAffectTheNextPage"
+    ],
+    "observations": [
+      "UI stage=inicio width=384 scale=1.0 text=11 controls=13 issues=0",
+      "UI stage=web width=384 scale=1.0 text=2 controls=8 issues=0",
+      "UI stage=menu width=384 scale=1.0 text=17 controls=17 issues=0",
+      "UI stage=silencio width=384 scale=1.0 text=11 controls=4 issues=0",
+      "UI stage=ajustes width=384 scale=1.0 text=18 controls=12 issues=0",
+      "UI stage=borrado width=384 scale=1.0 text=4 controls=4 issues=0",
+      "UI stage=pestanas width=384 scale=1.0 text=4 controls=7 issues=0",
+      "UI stage=proteccion width=384 scale=1.0 text=18 controls=6 issues=0",
+      "UI stage=subtitulos width=384 scale=1.0 text=7 controls=5 issues=0",
+      "UI stage=lector width=384 scale=1.0 text=7 controls=4 issues=0",
+      "UI stage=aspecto width=384 scale=1.0 text=16 controls=13 issues=0",
+      "UI stage=indice width=384 scale=1.0 text=16 controls=11 issues=0",
+      "UI stage=enlace width=384 scale=1.0 text=12 controls=8 issues=0",
+      "UI stage=buscarTexto width=384 scale=1.0 text=8 controls=4 issues=0",
+      "UI stage=lecturaPrivada width=384 scale=1.0 text=7 controls=4 issues=0",
+      "UI stage=aspectoPrivado width=384 scale=1.0 text=17 controls=13 issues=0",
+      "UI stage=buscarPrivado width=384 scale=1.0 text=7 controls=4 issues=0",
+      "UI stage=privada width=384 scale=1.0 text=9 controls=9 issues=0",
+      "NAV observer=false kept=6 actions=5 retained=true",
+      "MULTI workers=0 caches=0 networkRestored=true",
+      "STORAGE deleteBrowsingData=true callback=true remaining=[false,false,false,false,false]",
+      "PRIVATE cookie_localStorage_indexedDB_cache_worker=[true,true,true,true,true] after=[false,false,false,false,false] normalPreserved=true",
+      "CLOSED registered=true pending=12 verified=false",
+      "WIPE deleteBrowsingData=true indexedDB_cache_worker=[true,true,true]",
+      "GUARD missingDocumentClosed=true",
+      "GUARD staleDeadlineIgnored=true timeoutClosed=true retryVerified=true"
+    ]
+  },
+  "tablet": {
+    "portrait": {
+      "normal": [
+        {
+          "stage": "inicio",
+          "width": "800",
+          "scale": "1.0",
+          "text": "11",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "web",
+          "width": "800",
+          "scale": "1.0",
+          "text": "2",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "menu",
+          "width": "800",
+          "scale": "1.0",
+          "text": "17",
+          "controls": "17",
+          "issues": "0"
+        },
+        {
+          "stage": "silencio",
+          "width": "800",
+          "scale": "1.0",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "ajustes",
+          "width": "800",
+          "scale": "1.0",
+          "text": "18",
+          "controls": "12",
+          "issues": "0"
+        },
+        {
+          "stage": "borrado",
+          "width": "800",
+          "scale": "1.0",
+          "text": "4",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "pestanas",
+          "width": "800",
+          "scale": "1.0",
+          "text": "4",
+          "controls": "7",
+          "issues": "0"
+        },
+        {
+          "stage": "proteccion",
+          "width": "800",
+          "scale": "1.0",
+          "text": "18",
+          "controls": "6",
+          "issues": "0"
+        },
+        {
+          "stage": "subtitulos",
+          "width": "800",
+          "scale": "1.0",
+          "text": "7",
+          "controls": "5",
+          "issues": "0"
+        },
+        {
+          "stage": "lector",
+          "width": "800",
+          "scale": "1.0",
+          "text": "14",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspecto",
+          "width": "800",
+          "scale": "1.0",
+          "text": "23",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "indice",
+          "width": "800",
+          "scale": "1.0",
+          "text": "23",
+          "controls": "11",
+          "issues": "0"
+        },
+        {
+          "stage": "enlace",
+          "width": "800",
+          "scale": "1.0",
+          "text": "19",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarTexto",
+          "width": "800",
+          "scale": "1.0",
+          "text": "13",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "lecturaPrivada",
+          "width": "800",
+          "scale": "1.0",
+          "text": "14",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspectoPrivado",
+          "width": "800",
+          "scale": "1.0",
+          "text": "24",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarPrivado",
+          "width": "800",
+          "scale": "1.0",
+          "text": "10",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "privada",
+          "width": "800",
+          "scale": "1.0",
+          "text": "9",
+          "controls": "9",
+          "issues": "0"
+        }
+      ],
+      "grande": [
+        {
+          "stage": "inicio",
+          "width": "800",
+          "scale": "1.5",
+          "text": "11",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "web",
+          "width": "800",
+          "scale": "1.5",
+          "text": "2",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "menu",
+          "width": "800",
+          "scale": "1.5",
+          "text": "17",
+          "controls": "17",
+          "issues": "0"
+        },
+        {
+          "stage": "silencio",
+          "width": "800",
+          "scale": "1.5",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "ajustes",
+          "width": "800",
+          "scale": "1.5",
+          "text": "18",
+          "controls": "12",
+          "issues": "0"
+        },
+        {
+          "stage": "borrado",
+          "width": "800",
+          "scale": "1.5",
+          "text": "4",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "pestanas",
+          "width": "800",
+          "scale": "1.5",
+          "text": "4",
+          "controls": "7",
+          "issues": "0"
+        },
+        {
+          "stage": "proteccion",
+          "width": "800",
+          "scale": "1.5",
+          "text": "18",
+          "controls": "6",
+          "issues": "0"
+        },
+        {
+          "stage": "subtitulos",
+          "width": "800",
+          "scale": "1.5",
+          "text": "7",
+          "controls": "5",
+          "issues": "0"
+        },
+        {
+          "stage": "lector",
+          "width": "800",
+          "scale": "1.5",
+          "text": "12",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspecto",
+          "width": "800",
+          "scale": "1.5",
+          "text": "21",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "indice",
+          "width": "800",
+          "scale": "1.5",
+          "text": "21",
+          "controls": "11",
+          "issues": "0"
+        },
+        {
+          "stage": "enlace",
+          "width": "800",
+          "scale": "1.5",
+          "text": "17",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarTexto",
+          "width": "800",
+          "scale": "1.5",
+          "text": "12",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "lecturaPrivada",
+          "width": "800",
+          "scale": "1.5",
+          "text": "12",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspectoPrivado",
+          "width": "800",
+          "scale": "1.5",
+          "text": "22",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarPrivado",
+          "width": "800",
+          "scale": "1.5",
+          "text": "8",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "privada",
+          "width": "800",
+          "scale": "1.5",
+          "text": "9",
+          "controls": "9",
+          "issues": "0"
+        }
+      ],
+      "maxima": [
+        {
+          "stage": "inicio",
+          "width": "800",
+          "scale": "2.0",
+          "text": "11",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "web",
+          "width": "800",
+          "scale": "2.0",
+          "text": "2",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "menu",
+          "width": "800",
+          "scale": "2.0",
+          "text": "17",
+          "controls": "17",
+          "issues": "0"
+        },
+        {
+          "stage": "silencio",
+          "width": "800",
+          "scale": "2.0",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "ajustes",
+          "width": "800",
+          "scale": "2.0",
+          "text": "18",
+          "controls": "12",
+          "issues": "0"
+        },
+        {
+          "stage": "borrado",
+          "width": "800",
+          "scale": "2.0",
+          "text": "4",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "pestanas",
+          "width": "800",
+          "scale": "2.0",
+          "text": "4",
+          "controls": "7",
+          "issues": "0"
+        },
+        {
+          "stage": "proteccion",
+          "width": "800",
+          "scale": "2.0",
+          "text": "18",
+          "controls": "6",
+          "issues": "0"
+        },
+        {
+          "stage": "subtitulos",
+          "width": "800",
+          "scale": "2.0",
+          "text": "7",
+          "controls": "5",
+          "issues": "0"
+        },
+        {
+          "stage": "lector",
+          "width": "800",
+          "scale": "2.0",
+          "text": "10",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspecto",
+          "width": "800",
+          "scale": "2.0",
+          "text": "19",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "indice",
+          "width": "800",
+          "scale": "2.0",
+          "text": "19",
+          "controls": "11",
+          "issues": "0"
+        },
+        {
+          "stage": "enlace",
+          "width": "800",
+          "scale": "2.0",
+          "text": "15",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarTexto",
+          "width": "800",
+          "scale": "2.0",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "lecturaPrivada",
+          "width": "800",
+          "scale": "2.0",
+          "text": "10",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspectoPrivado",
+          "width": "800",
+          "scale": "2.0",
+          "text": "20",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarPrivado",
+          "width": "800",
+          "scale": "2.0",
+          "text": "7",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "privada",
+          "width": "800",
+          "scale": "2.0",
+          "text": "9",
+          "controls": "9",
+          "issues": "0"
+        }
+      ]
+    },
+    "landscape": {
+      "normal": [
+        {
+          "stage": "inicio",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "11",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "web",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "2",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "menu",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "17",
+          "controls": "17",
+          "issues": "0"
+        },
+        {
+          "stage": "silencio",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "ajustes",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "18",
+          "controls": "12",
+          "issues": "0"
+        },
+        {
+          "stage": "borrado",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "4",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "pestanas",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "4",
+          "controls": "7",
+          "issues": "0"
+        },
+        {
+          "stage": "proteccion",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "18",
+          "controls": "6",
+          "issues": "0"
+        },
+        {
+          "stage": "subtitulos",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "7",
+          "controls": "5",
+          "issues": "0"
+        },
+        {
+          "stage": "lector",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "12",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspecto",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "21",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "indice",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "21",
+          "controls": "11",
+          "issues": "0"
+        },
+        {
+          "stage": "enlace",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "17",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarTexto",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "lecturaPrivada",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "12",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspectoPrivado",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "22",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarPrivado",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "8",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "privada",
+          "width": "1280",
+          "scale": "1.0",
+          "text": "9",
+          "controls": "9",
+          "issues": "0"
+        }
+      ],
+      "grande": [
+        {
+          "stage": "inicio",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "11",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "web",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "2",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "menu",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "17",
+          "controls": "17",
+          "issues": "0"
+        },
+        {
+          "stage": "silencio",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "ajustes",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "18",
+          "controls": "12",
+          "issues": "0"
+        },
+        {
+          "stage": "borrado",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "4",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "pestanas",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "4",
+          "controls": "7",
+          "issues": "0"
+        },
+        {
+          "stage": "proteccion",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "18",
+          "controls": "6",
+          "issues": "0"
+        },
+        {
+          "stage": "subtitulos",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "7",
+          "controls": "5",
+          "issues": "0"
+        },
+        {
+          "stage": "lector",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "8",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspecto",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "17",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "indice",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "17",
+          "controls": "11",
+          "issues": "0"
+        },
+        {
+          "stage": "enlace",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "13",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarTexto",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "9",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "lecturaPrivada",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "8",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspectoPrivado",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "18",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarPrivado",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "7",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "privada",
+          "width": "1280",
+          "scale": "1.5",
+          "text": "9",
+          "controls": "9",
+          "issues": "0"
+        }
+      ],
+      "maxima": [
+        {
+          "stage": "inicio",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "11",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "web",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "2",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "menu",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "17",
+          "controls": "17",
+          "issues": "0"
+        },
+        {
+          "stage": "silencio",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "11",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "ajustes",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "18",
+          "controls": "12",
+          "issues": "0"
+        },
+        {
+          "stage": "borrado",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "4",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "pestanas",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "4",
+          "controls": "7",
+          "issues": "0"
+        },
+        {
+          "stage": "proteccion",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "18",
+          "controls": "6",
+          "issues": "0"
+        },
+        {
+          "stage": "subtitulos",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "7",
+          "controls": "5",
+          "issues": "0"
+        },
+        {
+          "stage": "lector",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "5",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspecto",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "14",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "indice",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "14",
+          "controls": "11",
+          "issues": "0"
+        },
+        {
+          "stage": "enlace",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "10",
+          "controls": "8",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarTexto",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "6",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "lecturaPrivada",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "5",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "aspectoPrivado",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "15",
+          "controls": "13",
+          "issues": "0"
+        },
+        {
+          "stage": "buscarPrivado",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "6",
+          "controls": "4",
+          "issues": "0"
+        },
+        {
+          "stage": "privada",
+          "width": "1280",
+          "scale": "2.0",
+          "text": "9",
+          "controls": "9",
+          "issues": "0"
+        }
+      ]
+    }
+  },
+  "interface": {
+    "normal": [
+      {
+        "stage": "inicio",
+        "width": "384",
+        "scale": "1.0",
+        "text": "11",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "web",
+        "width": "384",
+        "scale": "1.0",
+        "text": "2",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "menu",
+        "width": "384",
+        "scale": "1.0",
+        "text": "17",
+        "controls": "17",
+        "issues": "0"
+      },
+      {
+        "stage": "silencio",
+        "width": "384",
+        "scale": "1.0",
+        "text": "11",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "ajustes",
+        "width": "384",
+        "scale": "1.0",
+        "text": "18",
+        "controls": "12",
+        "issues": "0"
+      },
+      {
+        "stage": "borrado",
+        "width": "384",
+        "scale": "1.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "pestanas",
+        "width": "384",
+        "scale": "1.0",
+        "text": "4",
+        "controls": "7",
+        "issues": "0"
+      },
+      {
+        "stage": "proteccion",
+        "width": "384",
+        "scale": "1.0",
+        "text": "18",
+        "controls": "6",
+        "issues": "0"
+      },
+      {
+        "stage": "subtitulos",
+        "width": "384",
+        "scale": "1.0",
+        "text": "7",
+        "controls": "5",
+        "issues": "0"
+      },
+      {
+        "stage": "lector",
+        "width": "384",
+        "scale": "1.0",
+        "text": "7",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspecto",
+        "width": "384",
+        "scale": "1.0",
+        "text": "16",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "indice",
+        "width": "384",
+        "scale": "1.0",
+        "text": "16",
+        "controls": "11",
+        "issues": "0"
+      },
+      {
+        "stage": "enlace",
+        "width": "384",
+        "scale": "1.0",
+        "text": "12",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarTexto",
+        "width": "384",
+        "scale": "1.0",
+        "text": "8",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "lecturaPrivada",
+        "width": "384",
+        "scale": "1.0",
+        "text": "7",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspectoPrivado",
+        "width": "384",
+        "scale": "1.0",
+        "text": "17",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarPrivado",
+        "width": "384",
+        "scale": "1.0",
+        "text": "7",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "privada",
+        "width": "384",
+        "scale": "1.0",
+        "text": "9",
+        "controls": "9",
+        "issues": "0"
+      }
+    ],
+    "grande": [
+      {
+        "stage": "inicio",
+        "width": "320",
+        "scale": "1.5",
+        "text": "11",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "web",
+        "width": "320",
+        "scale": "1.5",
+        "text": "2",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "menu",
+        "width": "320",
+        "scale": "1.5",
+        "text": "17",
+        "controls": "17",
+        "issues": "0"
+      },
+      {
+        "stage": "silencio",
+        "width": "320",
+        "scale": "1.5",
+        "text": "11",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "ajustes",
+        "width": "320",
+        "scale": "1.5",
+        "text": "18",
+        "controls": "12",
+        "issues": "0"
+      },
+      {
+        "stage": "borrado",
+        "width": "320",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "pestanas",
+        "width": "320",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "7",
+        "issues": "0"
+      },
+      {
+        "stage": "proteccion",
+        "width": "320",
+        "scale": "1.5",
+        "text": "18",
+        "controls": "6",
+        "issues": "0"
+      },
+      {
+        "stage": "subtitulos",
+        "width": "320",
+        "scale": "1.5",
+        "text": "7",
+        "controls": "5",
+        "issues": "0"
+      },
+      {
+        "stage": "lector",
+        "width": "320",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspecto",
+        "width": "320",
+        "scale": "1.5",
+        "text": "13",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "indice",
+        "width": "320",
+        "scale": "1.5",
+        "text": "13",
+        "controls": "11",
+        "issues": "0"
+      },
+      {
+        "stage": "enlace",
+        "width": "320",
+        "scale": "1.5",
+        "text": "9",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarTexto",
+        "width": "320",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "lecturaPrivada",
+        "width": "320",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspectoPrivado",
+        "width": "320",
+        "scale": "1.5",
+        "text": "14",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarPrivado",
+        "width": "320",
+        "scale": "1.5",
+        "text": "6",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "privada",
+        "width": "320",
+        "scale": "1.5",
+        "text": "9",
+        "controls": "9",
+        "issues": "0"
+      }
+    ],
+    "maxima": [
+      {
+        "stage": "inicio",
+        "width": "320",
+        "scale": "2.0",
+        "text": "11",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "web",
+        "width": "320",
+        "scale": "2.0",
+        "text": "2",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "menu",
+        "width": "320",
+        "scale": "2.0",
+        "text": "17",
+        "controls": "17",
+        "issues": "0"
+      },
+      {
+        "stage": "silencio",
+        "width": "320",
+        "scale": "2.0",
+        "text": "11",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "ajustes",
+        "width": "320",
+        "scale": "2.0",
+        "text": "18",
+        "controls": "12",
+        "issues": "0"
+      },
+      {
+        "stage": "borrado",
+        "width": "320",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "pestanas",
+        "width": "320",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "7",
+        "issues": "0"
+      },
+      {
+        "stage": "proteccion",
+        "width": "320",
+        "scale": "2.0",
+        "text": "18",
+        "controls": "6",
+        "issues": "0"
+      },
+      {
+        "stage": "subtitulos",
+        "width": "320",
+        "scale": "2.0",
+        "text": "7",
+        "controls": "5",
+        "issues": "0"
+      },
+      {
+        "stage": "lector",
+        "width": "320",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspecto",
+        "width": "320",
+        "scale": "2.0",
+        "text": "13",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "indice",
+        "width": "320",
+        "scale": "2.0",
+        "text": "13",
+        "controls": "11",
+        "issues": "0"
+      },
+      {
+        "stage": "enlace",
+        "width": "320",
+        "scale": "2.0",
+        "text": "9",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarTexto",
+        "width": "320",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "lecturaPrivada",
+        "width": "320",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspectoPrivado",
+        "width": "320",
+        "scale": "2.0",
+        "text": "14",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarPrivado",
+        "width": "320",
+        "scale": "2.0",
+        "text": "5",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "privada",
+        "width": "320",
+        "scale": "2.0",
+        "text": "9",
+        "controls": "9",
+        "issues": "0"
+      }
+    ]
+  },
+  "landscape": {
+    "normal": [
+      {
+        "stage": "inicio",
+        "width": "853",
+        "scale": "1.0",
+        "text": "11",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "web",
+        "width": "853",
+        "scale": "1.0",
+        "text": "2",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "menu",
+        "width": "853",
+        "scale": "1.0",
+        "text": "17",
+        "controls": "17",
+        "issues": "0"
+      },
+      {
+        "stage": "silencio",
+        "width": "853",
+        "scale": "1.0",
+        "text": "11",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "ajustes",
+        "width": "853",
+        "scale": "1.0",
+        "text": "18",
+        "controls": "12",
+        "issues": "0"
+      },
+      {
+        "stage": "borrado",
+        "width": "853",
+        "scale": "1.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "pestanas",
+        "width": "853",
+        "scale": "1.0",
+        "text": "4",
+        "controls": "7",
+        "issues": "0"
+      },
+      {
+        "stage": "proteccion",
+        "width": "853",
+        "scale": "1.0",
+        "text": "18",
+        "controls": "6",
+        "issues": "0"
+      },
+      {
+        "stage": "subtitulos",
+        "width": "853",
+        "scale": "1.0",
+        "text": "7",
+        "controls": "5",
+        "issues": "0"
+      },
+      {
+        "stage": "lector",
+        "width": "853",
+        "scale": "1.0",
+        "text": "5",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspecto",
+        "width": "853",
+        "scale": "1.0",
+        "text": "14",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "indice",
+        "width": "853",
+        "scale": "1.0",
+        "text": "14",
+        "controls": "11",
+        "issues": "0"
+      },
+      {
+        "stage": "enlace",
+        "width": "853",
+        "scale": "1.0",
+        "text": "10",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarTexto",
+        "width": "853",
+        "scale": "1.0",
+        "text": "5",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "lecturaPrivada",
+        "width": "853",
+        "scale": "1.0",
+        "text": "5",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspectoPrivado",
+        "width": "853",
+        "scale": "1.0",
+        "text": "15",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarPrivado",
+        "width": "853",
+        "scale": "1.0",
+        "text": "6",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "privada",
+        "width": "853",
+        "scale": "1.0",
+        "text": "9",
+        "controls": "9",
+        "issues": "0"
+      }
+    ],
+    "grande": [
+      {
+        "stage": "inicio",
+        "width": "640",
+        "scale": "1.5",
+        "text": "11",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "web",
+        "width": "640",
+        "scale": "1.5",
+        "text": "2",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "menu",
+        "width": "640",
+        "scale": "1.5",
+        "text": "17",
+        "controls": "17",
+        "issues": "0"
+      },
+      {
+        "stage": "silencio",
+        "width": "640",
+        "scale": "1.5",
+        "text": "11",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "ajustes",
+        "width": "640",
+        "scale": "1.5",
+        "text": "18",
+        "controls": "12",
+        "issues": "0"
+      },
+      {
+        "stage": "borrado",
+        "width": "640",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "pestanas",
+        "width": "640",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "7",
+        "issues": "0"
+      },
+      {
+        "stage": "proteccion",
+        "width": "640",
+        "scale": "1.5",
+        "text": "18",
+        "controls": "6",
+        "issues": "0"
+      },
+      {
+        "stage": "subtitulos",
+        "width": "640",
+        "scale": "1.5",
+        "text": "7",
+        "controls": "5",
+        "issues": "0"
+      },
+      {
+        "stage": "lector",
+        "width": "640",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspecto",
+        "width": "640",
+        "scale": "1.5",
+        "text": "13",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "indice",
+        "width": "640",
+        "scale": "1.5",
+        "text": "13",
+        "controls": "11",
+        "issues": "0"
+      },
+      {
+        "stage": "enlace",
+        "width": "640",
+        "scale": "1.5",
+        "text": "9",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarTexto",
+        "width": "640",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "lecturaPrivada",
+        "width": "640",
+        "scale": "1.5",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspectoPrivado",
+        "width": "640",
+        "scale": "1.5",
+        "text": "14",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarPrivado",
+        "width": "640",
+        "scale": "1.5",
+        "text": "5",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "privada",
+        "width": "640",
+        "scale": "1.5",
+        "text": "9",
+        "controls": "9",
+        "issues": "0"
+      }
+    ],
+    "maxima": [
+      {
+        "stage": "inicio",
+        "width": "640",
+        "scale": "2.0",
+        "text": "11",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "web",
+        "width": "640",
+        "scale": "2.0",
+        "text": "2",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "menu",
+        "width": "640",
+        "scale": "2.0",
+        "text": "17",
+        "controls": "17",
+        "issues": "0"
+      },
+      {
+        "stage": "silencio",
+        "width": "640",
+        "scale": "2.0",
+        "text": "11",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "ajustes",
+        "width": "640",
+        "scale": "2.0",
+        "text": "18",
+        "controls": "12",
+        "issues": "0"
+      },
+      {
+        "stage": "borrado",
+        "width": "640",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "pestanas",
+        "width": "640",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "7",
+        "issues": "0"
+      },
+      {
+        "stage": "proteccion",
+        "width": "640",
+        "scale": "2.0",
+        "text": "18",
+        "controls": "6",
+        "issues": "0"
+      },
+      {
+        "stage": "subtitulos",
+        "width": "640",
+        "scale": "2.0",
+        "text": "7",
+        "controls": "5",
+        "issues": "0"
+      },
+      {
+        "stage": "lector",
+        "width": "640",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspecto",
+        "width": "640",
+        "scale": "2.0",
+        "text": "13",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "indice",
+        "width": "640",
+        "scale": "2.0",
+        "text": "13",
+        "controls": "11",
+        "issues": "0"
+      },
+      {
+        "stage": "enlace",
+        "width": "640",
+        "scale": "2.0",
+        "text": "9",
+        "controls": "8",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarTexto",
+        "width": "640",
+        "scale": "2.0",
+        "text": "3",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "lecturaPrivada",
+        "width": "640",
+        "scale": "2.0",
+        "text": "4",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "aspectoPrivado",
+        "width": "640",
+        "scale": "2.0",
+        "text": "14",
+        "controls": "13",
+        "issues": "0"
+      },
+      {
+        "stage": "buscarPrivado",
+        "width": "640",
+        "scale": "2.0",
+        "text": "5",
+        "controls": "4",
+        "issues": "0"
+      },
+      {
+        "stage": "privada",
+        "width": "640",
+        "scale": "2.0",
+        "text": "9",
+        "controls": "9",
+        "issues": "0"
+      }
+    ]
+  },
+  "debug_sha256": "33a0fe694882b25e60addb1323c468e229d526b4e8a765f6b5f5728e00159bb2",
+  "instrumentation_sha256": "50e0c6aa2ba926abc940d573655b85978d2f4551a97476de65d0ea84d4d7b0c0",
+  "prior_runs": [
+    {
+      "ran": 81,
+      "failures": 1,
+      "case": "BrowserTest.newWindowPopupAndRedirectRemainSilent",
+      "message": "Timeout · navigation to /start",
+      "timeout_ms": 15000
+    }
+  ],
+  "isolated_checks": [
+    {
+      "http_status": 200,
+      "passed": 1,
+      "seconds": 2.177
+    },
+    {
+      "http_status": 200,
+      "passed": 1,
+      "seconds": 1.648
+    },
+    {
+      "http_status": 200,
+      "passed": 1,
+      "seconds": 3.269
+    },
+    {
+      "http_status": 200,
+      "passed": 1,
+      "seconds": 1.734
+    },
+    {
+      "http_status": 200,
+      "passed": 1,
+      "seconds": 1.784
+    },
+    {
+      "http_status": 200,
+      "passed": 1,
+      "seconds": 2.233
+    }
+  ]
+}

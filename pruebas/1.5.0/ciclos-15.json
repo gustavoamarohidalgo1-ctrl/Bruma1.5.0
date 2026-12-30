@@ -1,0 +1,438 @@
+{
+  "normal": {
+    "initial": {
+      "webviews": 1,
+      "activities": 1,
+      "pss_kib": 97525
+    },
+    "cycles": [
+      {
+        "cycle": 1,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 88487
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85845
+        }
+      },
+      {
+        "cycle": 2,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87323
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85983
+        }
+      },
+      {
+        "cycle": 3,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87433
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86029
+        }
+      },
+      {
+        "cycle": 4,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87497
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86234
+        }
+      },
+      {
+        "cycle": 5,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87609
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86241
+        }
+      },
+      {
+        "cycle": 6,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87597
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86298
+        }
+      },
+      {
+        "cycle": 7,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87594
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86302
+        }
+      },
+      {
+        "cycle": 8,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87637
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86369
+        }
+      },
+      {
+        "cycle": 9,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87674
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86394
+        }
+      },
+      {
+        "cycle": 10,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87674
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86510
+        }
+      }
+    ],
+    "document_loads": 1,
+    "page_restored": true,
+    "android": 15,
+    "private": false,
+    "package": "app.bruma.browser.prueba",
+    "sha256": "bffa5da737eaa6e88aa828e0cd647129d48d108ba786c4f4264b374942446681",
+    "paragraphs": 450,
+    "document_sha256": "8d72ac3ffb8d1128a807ae6b308a0e0fee9389e7ef3b0a84579da819bf7247a3",
+    "target": 221
+  },
+  "privada": {
+    "initial": {
+      "webviews": 1,
+      "activities": 1,
+      "pss_kib": 97234
+    },
+    "cycles": [
+      {
+        "cycle": 1,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98636
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 96884
+        }
+      },
+      {
+        "cycle": 2,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98203
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 96975
+        }
+      },
+      {
+        "cycle": 3,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98319
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97047
+        }
+      },
+      {
+        "cycle": 4,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98359
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97103
+        }
+      },
+      {
+        "cycle": 5,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98427
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97135
+        }
+      },
+      {
+        "cycle": 6,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98435
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97174
+        }
+      },
+      {
+        "cycle": 7,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98546
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97214
+        }
+      },
+      {
+        "cycle": 8,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98496
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97244
+        }
+      },
+      {
+        "cycle": 9,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98529
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97245
+        }
+      },
+      {
+        "cycle": 10,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": true,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98537
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97245
+        }
+      }
+    ],
+    "document_loads": 1,
+    "page_restored": true,
+    "android": 15,
+    "private": true,
+    "package": "app.bruma.browser.prueba",
+    "sha256": "bffa5da737eaa6e88aa828e0cd647129d48d108ba786c4f4264b374942446681",
+    "paragraphs": 450,
+    "document_sha256": "8d72ac3ffb8d1128a807ae6b308a0e0fee9389e7ef3b0a84579da819bf7247a3",
+    "target": 221
+  }
+}

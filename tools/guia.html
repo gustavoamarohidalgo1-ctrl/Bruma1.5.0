@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#091622">
+<title>Bruma @@VERSION@@ para Android · Guía de uso</title>
+<style>
+@font-face{font-family:Manrope;src:url("data:font/ttf;base64,@@FONT@@") format("truetype");font-weight:200 800;font-display:swap}
+:root{color-scheme:dark;--ink:#091622;--mint:#91f0db;--text:#f2f9fc;--fog:#b4c9da;--line:#294151;--shade:#133443}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;color:var(--text);background:radial-gradient(ellipse at 79% 35%,#13425085,transparent 44%),var(--ink);font:500 16px/1.55 Manrope,system-ui,sans-serif}
+header,main,footer{width:min(1110px,calc(100% - 100px));margin:auto}
+header,footer,.brand,.edition,.choices,section button{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:18px}
+header{border-bottom:1px solid var(--line);padding:21px 0}
+.brand{gap:5px;font-size:27px;font-weight:790;letter-spacing:-1px}
+.brand svg{width:48px;height:48px;margin-left:-8px}
+.edition{gap:22px;font-size:14px;font-weight:600;color:var(--fog)}
+a{color:var(--mint);text-underline-offset:4px;display:inline-flex;align-items:center;min-height:48px}
+main{display:grid;grid-template-columns:minmax(0,1.34fr) minmax(260px,1fr);gap:clamp(36px,7vw,100px);padding:clamp(35px,6.8vh,83px) 0 64px;align-items:start}
+article{min-width:0}
+h1,h2,p,figure{margin:0}
+h1{max-width:13ch;font-size:clamp(47px,5.55vw,78px);line-height:1.03;letter-spacing:-.058em;font-weight:790}
+h1 span{display:block;color:var(--mint)}
+.intro{color:var(--fog);font-size:clamp(16px,1.48vw,19px);margin-top:20px;max-width:30em}
+button{border:0;font:inherit;line-height:1.42;color:inherit;text-align:left;cursor:pointer;background:none;min-height:48px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:6px}
+.choices{flex-wrap:wrap;gap:6px;margin:30px 0 18px}
+.choices button{font-size:14px;font-weight:710;padding:10px clamp(10px,1vw,17px);color:var(--fog);border-radius:15px}
+.choices button:hover{background:#142f3e;color:white}
+.choices button[aria-pressed=true]{color:var(--mint);background:var(--shade);box-shadow:inset 0 0 0 1px #387072}
+.group{border-top:1px solid var(--line)}
+.group h2{display:none}
+section{border-bottom:1px solid var(--line);scroll-margin-top:15px}
+section button{font-size:clamp(16px,1.64vw,19px);font-weight:710;letter-spacing:-.016em;gap:17px;padding:16px 3px;width:100%}
+section button span{font-size:13px;letter-spacing:.04em;font-weight:630;color:#99b3c7}
+section button::after{content:"+";margin-left:auto;width:18px;flex:none;text-align:center;font-size:22px;font-weight:450;color:#9ebacf}
+section button[aria-expanded=true]::after{content:"−";color:var(--mint)}
+section button:hover,section button[aria-expanded=true],section button[aria-expanded=true] span{color:var(--mint)}
+.detail{font-size:16px;color:var(--fog);line-height:1.7;margin:0 23px 22px 37px;overflow-wrap:anywhere}
+.detail p+p{margin-top:10px}
+strong{font-weight:720;color:var(--text)}
+figure{display:grid;justify-items:center;position:sticky;top:27px;min-width:0}
+.phone{padding:8px;border-radius:40px;background:#050e16;border:1px solid #486779;width:min(100%,350px,max(253px,35svh));box-shadow:0 15px 60px #0006,0 0 95px #228a9722}
+.phone img{display:block;border-radius:32px;width:100%;height:auto;aspect-ratio:9/20;object-fit:contain;background:var(--ink)}
+footer{padding:22px 0 32px;border-top:1px solid var(--line);color:var(--fog);font-size:13px}
+footer b{white-space:nowrap;font-weight:700}
+[hidden]{display:none!important}
+@media(max-width:980px){
+header,main,footer{width:calc(100% - 54px)}
+main{gap:35px}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.choices button{text-align:center;background:#132937}
+.detail{font-size:15px;margin-left:0;margin-right:12px}
+}
+@media(max-width:720px){
+header,main,footer{width:calc(100% - 40px)}
+header{padding:10px 0;gap:7px}.brand{font-size:23px;gap:1px}.brand svg{width:43px;height:43px}
+.edition{gap:11px;font-size:13px}.edition .os{display:none}
+main{display:block;padding:32px 0 40px}
+h1{font-size:clamp(36px,9vw,52px)}
+.choices{margin:22px 0 17px}
+.detail{margin:0 1px 17px}
+section button{gap:12px}
+figure{position:static;margin:24px 0}
+.phone{width:min(100%,270px);padding:6px;border-radius:34px}
+.phone img{border-radius:28px}
+footer{flex-wrap:wrap;gap:6px}
+}
+@media(max-width:360px){header,main,footer{width:calc(100% - 30px)}.edition{font-size:12px;gap:8px}.brand{font-size:21px}.choices button{padding-inline:6px}}
+@media print{
+:root{color-scheme:light;--ink:#fff;--text:#112939;--mint:#075d55;--fog:#1e4052;--line:#bccbd0}
+body{background:white;font-size:11pt}
+header,main,footer{width:100%;padding:10pt 0}
+main{display:block}figure,.choices,header a,section button::after{display:none!important}
+h1{font-size:28pt;max-width:none}.intro{font-size:12pt;max-width:none}
+.group,.group[hidden],.group h2,.detail[hidden]{display:block!important}
+.group{border-top:0}.group h2{font-size:17pt;margin:20pt 0 3pt;break-after:avoid;color:var(--mint)}
+section{break-inside:avoid}section button{min-height:0;font-size:12pt;padding:9pt 0 3pt}
+.detail{font-size:10.5pt;line-height:1.4;margin:2pt 0 10pt}.detail p+p{margin-top:4pt}
+}
+</style>
+<noscript><style>.choices,section button::after{display:none}.group h2{display:block;margin:24px 0 12px}.group{border:0}section button{cursor:default}</style></noscript>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 108 108" aria-hidden="true"><path fill="#93F6DC" d="M56,25A23,23 0,0 0,31 51C39,47 45,53 54,51C65,49 73,44 76,38C65,42 55,37 56,25Z"/><path fill="#65D9EF" d="M24,59C34,53 42,58 52,57C65,56 69,50 82,52C74,64 61,68 49,65C39,62 32,62 24,65Z"/><path fill="#91B4FF" d="M31,71C42,65 57,78 74,67C68,78 53,80 43,76C38,74 34,74 31,75Z"/><path fill="#F0FFFB" d="M66,23Q67,30 73,31Q67,32 66,38Q65,32 59,31Q65,30 66,23Z"/></svg> Bruma</div>
+<div class="edition"><span><span class="os">Android · </span>@@VERSION@@</span><a href="#inicio">Instalación</a></div>
+</header>
+<main>
+<article>
+<h1>Lee a tu ritmo, <span>en silencio.</span></h1>
+<p class="intro">Ajusta la letra, activa los subtítulos o pon un vídeo en pausa sin cambiar el volumen del teléfono.</p>
+<div role="group" class="choices" aria-label="Temas de la guía">@@MENUS@@</div>
+<nav aria-label="Preguntas y respuestas">
+@@TOPICS@@
+</nav>
+</article>
+<figure aria-live="polite"><div class="phone">
+@@IMAGES@@
+</div></figure>
+</main>
+<footer><p>Android 8 o posterior con WebView compatible. Las imágenes corresponden a páginas locales de prueba.</p><b>Guía de Bruma @@VERSION@@</b></footer>
+<script>
+(() => {
+    const groups = Array.from(document.querySelectorAll('.group'));
+    const tabs = Array.from(document.querySelectorAll('.choices button'));
+    const items = Array.from(document.querySelectorAll('section'));
+    const shots = Array.from(document.querySelectorAll('.phone img'));
+    const figure = document.querySelector('figure'), main = document.querySelector('main');
+    const small = matchMedia('(max-width:720px)');
+    let current = 0, expanded = true;
+    const control = i => items[i].firstElementChild;
+    function layout(){
+        const next = small.matches ? items[current] : main;
+        if(figure.parentElement !== next) next.appendChild(figure);
+        figure.hidden = small.matches && !expanded;
+    }
+    function select(index, open=true, update=true) {
+        if(index < 0 || index >= items.length) return;
+        current = index; expanded = open;
+        groups.forEach((g,i)=>{
+            const visible = g.contains(items[current]);
+            g.hidden = !visible;
+            tabs[i].setAttribute('aria-pressed',String(visible));
+        });
+        items.forEach((item,i)=>{
+            const active = i===current && open;
+            control(i).setAttribute('aria-expanded',String(active));
+            item.querySelector('.detail').hidden = !active;
+            shots[i].hidden = current!==i;
+        });
+        layout();
+        if(update) {
+            try {history.replaceState(null,'','#'+items[current].id)} catch(e) { /* local files */ }
+        }
+    }
+    function keepInView(node){
+        const box = node.getBoundingClientRect();
+        if(box.top < 0 || box.bottom > innerHeight*.8) node.scrollIntoView({block:'start'});
+    }
+    tabs.forEach((tab,i)=>{
+        tab.addEventListener('click',()=>{
+            select(items.indexOf(groups[i].querySelector('section')));
+            keepInView(tab);
+        });
+        tab.addEventListener('keydown',e=>{
+            if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key)) return;
+            e.preventDefault();
+            const n = e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;
+            tabs[n].focus();tabs[n].click();
+        });
+    });
+    items.forEach((item,i)=>{
+        control(i).addEventListener('click',()=>{
+            select(i, i!==current || !expanded);
+            keepInView(item.firstElementChild);
+        });
+        control(i).addEventListener('keydown',e=>{
+            if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key)) return;
+            e.preventDefault();
+            const available=items.filter(el=>el.parentElement===item.parentElement);
+            const n=e.key==='Home'?0:e.key==='End'?available.length-1:(available.indexOf(item)+(e.key==='ArrowDown'?1:-1)+available.length)%available.length;
+            const next=items.indexOf(available[n]);
+            select(next);control(next).focus();keepInView(control(next));
+        });
+    });
+    const openHash=()=>{
+        const wanted=items.findIndex(item=>'#'+item.id===location.hash);
+        select(Math.max(wanted,0),true,false);
+        if(wanted>=0) keepInView(control(wanted));
+    };
+    document.querySelector('header a').addEventListener('click',e=>{
+        e.preventDefault();
+        const i=items.indexOf(document.getElementById('inicio'));
+        select(i);control(i).focus();keepInView(control(i));
+    });
+    addEventListener('hashchange',openHash);
+    if(small.addEventListener)small.addEventListener('change',layout);else small.addListener(layout);
+    openHash();
+})();
+</script>
+<!--
+@@LICENSE@@
+-->
+</body>
+</html>

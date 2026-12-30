@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="lab.receptor" android:versionCode="1" android:versionName="1.0">
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <application android:allowBackup="false" android:label="Controles de ensayo" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".Inicio" android:exported="true"/>
+        <service android:name=".Inicio$Referencia" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+    </application>
+</manifest>

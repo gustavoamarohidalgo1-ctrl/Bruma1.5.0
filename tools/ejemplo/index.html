@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Una noche en el lago</title>
+<style>
+*{box-sizing:border-box}
+:root{background:#091724;color:#eff6fa;font:16px/1.55 system-ui,sans-serif}
+body{margin:0}
+main{max-width:42rem;margin:auto;padding:clamp(18px,5.6vw,32px) clamp(12px,4.1vw,30px)}
+.title,section,.credits{display:flex;align-items:center;gap:12px}
+.title{font-size:11px;font-weight:720;color:#92daca;letter-spacing:.14em;gap:8px}
+h1{font-size:clamp(23px,7vw,35px);line-height:1.18;letter-spacing:-.036em;margin:9px 0 19px;font-weight:680}
+video{display:block;background:#0d2435;border-radius:16px;width:100%;aspect-ratio:5/4}
+video::cue{font-size:165%;color:#fff;background:rgba(4,15,32,.86);font-family:system-ui,sans-serif}
+section{margin:15px 0 24px}
+button{color:#0a2631;background:#92efdb;font:650 15px/1.2 system-ui,sans-serif;border:none;border-radius:50%;flex:0 0 50px;height:50px;display:grid;place-items:center;padding:0}
+button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+button svg{width:26px;height:26px;fill:currentColor}
+button[aria-label="Pausar"] .play,button:not([aria-label="Pausar"]) .pause{display:none}
+.track{flex:1;background:#264152;height:5px;border-radius:8px;overflow:hidden}
+#played{display:block;height:100%;background:#92efdb;transform-origin:left;transform:scaleX(0)}
+time{color:#bfd0df;font-variant-numeric:tabular-nums;font-size:13px}
+.credits{border-top:1px solid #263d4d;padding-top:18px;align-items:flex-start}
+.credits svg{flex:0 0 25px;color:#92daca}
+p{margin:0;font-size:14px;color:#aec0d1}
+strong{display:block;color:#e6eef6;font-weight:620;margin-bottom:3px}
+@media(max-height:480px) and (orientation:landscape){
+ main{display:grid;max-width:58rem;grid-template-columns:min(49vw,calc(125vh - 20px)) minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:clamp(12px,3vw,32px);padding:8px 12px;justify-content:center;align-content:center;min-height:100vh}
+ .title{display:none}
+ h1{font-size:clamp(18px,3.2vw,26px);margin:0;align-self:end}
+ video{grid-area:1 / 1 / 4 / 2;align-self:center;position:sticky;top:8px;max-height:calc(100vh - 16px);object-fit:contain}
+ section{margin:8px 0;gap:8px}
+ .credits{padding-top:9px;gap:8px}
+ p{font-size:13px}
+}
+@media(max-height:182px) and (orientation:landscape){
+ main{grid-template-rows:auto auto}
+ video{grid-row-end:3}
+ .credits{grid-column:2;grid-row:3}
+}
+@media(max-height:480px) and (max-width:435px) and (orientation:landscape){
+ .credits svg,.track{display:none}
+ section{justify-content:space-between;flex-wrap:wrap}
+}
+</style>
+<main>
+<div class="title">
+<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.65" aria-hidden="true">
+<path d="M4 14a8.6 8.6 0 0 1 7.5-11 6.5 6.5 0 0 0 8.2 8 8.4 8.4 0 0 1-.9 3M2 17q2-1.5 5 0t5 0 5 0 5 0M5 21q2-1 4 0t5 0 5 0"/>
+</svg>
+VÍDEO LOCAL
+</div>
+<h1>Una noche en el lago</h1>
+<video playsinline preload="auto" poster="portada.jpg" src="lago.mp4" width="900" height="720" aria-label="Un velero cruza el lago bajo la luna" style="height:auto">
+  <track kind="subtitles" label="Español" srclang="es" src="es.vtt">
+  <track kind="subtitles" label="English" srclang="en" src="en.vtt">
+</video>
+<section aria-label="Controles del vídeo">
+  <button type="button" aria-label="Reproducir">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="M7 4.4Q7 2.6 8.6 3.5l12 7.5q1.2 1 0 2l-12 7.5Q7 21.4 7 19.6Z"/><path class="pause" d="M5 4H10V20H5ZM14 4H19V20H14Z"/></svg>
+  </button>
+  <div class="track" aria-hidden="true"><span id="played"></span></div>
+  <time>0:00 / 0:36</time>
+</section>
+<div class="credits">
+  <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+    <rect x="2" y="4" width="20" height="16" rx="4"/><path d="M6 11h6m3 0h3M6 15h2m3 0h7"/>
+  </svg>
+  <p><strong>Español e inglés</strong>Abre Menú y elige «Subtítulos del vídeo» para cambiar de idioma.<br><a style="color:#8ee4d9;display:inline-block;padding-block:12px" href="/lectura">Leer el relato «La otra orilla»</a></p>
+</div>
+</main>
+<script>
+const video = document.querySelector('video');
+const button = document.querySelector('button');
+const time = document.querySelector('time');
+const played = document.querySelector('#played');
+function render() {
+  const s = Math.floor(video.currentTime);
+  time.textContent = '0:' + String(s).padStart(2,'0') + ' / 0:36';
+  played.style.transform = 'scaleX(' + Math.min(1, video.currentTime / 36) + ')';
+  button.setAttribute('aria-label', video.paused ? (video.ended ? 'Volver a reproducir' : 'Reproducir') : 'Pausar');
+}
+function toggle() {
+  if (video.paused) video.play().catch(() => { video.controls = true; });
+  else video.pause();
+}
+for (const event of ['play','pause','timeupdate','ended']) video.addEventListener(event, render);
+button.addEventListener('click', toggle);
+video.addEventListener('click', toggle);
+</script>
+</html>

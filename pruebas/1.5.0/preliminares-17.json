@@ -1,0 +1,1852 @@
+{
+  "android": 17,
+  "apk_sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+  "version": "1.5.0",
+  "included_in_final_measurements": false,
+  "reader": {
+    "normal": {
+      "observations": 78,
+      "reading_samples": 25,
+      "paused_samples": 31,
+      "advance_seconds": 4.319,
+      "paused_drift_seconds": 0.0,
+      "during": [
+        1.455976,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "before_return": [
+        5.774938,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "paused": [
+        7.063586,
+        true,
+        true,
+        0,
+        1,
+        true
+      ],
+      "loads": {
+        "document": 1
+      },
+      "scroll_restored": true,
+      "native_reader": true,
+      "rotation": [
+        {
+          "width": 384,
+          "height": 640,
+          "secure": false,
+          "elapsed": 4.985,
+          "position": 3.974441
+        },
+        {
+          "width": 796,
+          "height": 217,
+          "secure": false,
+          "elapsed": 5.344,
+          "position": 4.33476
+        },
+        {
+          "width": 384,
+          "height": 640,
+          "secure": false,
+          "elapsed": 6.243,
+          "position": 5.23389
+        }
+      ],
+      "pcm": {
+        "first_packet_s": 0.015454,
+        "last_packet_s": 13.988989,
+        "max_packet_gap_s": 0.015,
+        "decoded_seconds": 13.97,
+        "requested_seconds": 14,
+        "events_s": {
+          "play": 0.753,
+          "reader": 2.421,
+          "native": 4.885,
+          "return": 6.885,
+          "pause": 8.014,
+          "paused": 8.438
+        },
+        "coverage_fraction": 0.9979,
+        "sparse": false,
+        "peak_dbfs": -84.3,
+        "rms_dbfs": -129.8,
+        "samples_per_channel": 616076,
+        "channels": 2,
+        "signal_dbfs": {
+          "730": -131.8
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 1232,
+        "peak_int": 2,
+        "nonzero_samples": 39,
+        "nonzero_by_10ms": {
+          "2": 24,
+          "19": 15
+        }
+      },
+      "package": "app.bruma.browser.prueba",
+      "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+      "private": false,
+      "android": 17
+    },
+    "privada": {
+      "observations": 77,
+      "reading_samples": 24,
+      "paused_samples": 31,
+      "advance_seconds": 4.139,
+      "paused_drift_seconds": 0.0,
+      "during": [
+        1.506848,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "before_return": [
+        5.646143,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "paused": [
+        6.929483,
+        true,
+        true,
+        0,
+        1,
+        true
+      ],
+      "loads": {
+        "document": 1
+      },
+      "scroll_restored": true,
+      "native_reader": true,
+      "rotation": [
+        {
+          "width": 384,
+          "height": 640,
+          "secure": true,
+          "elapsed": 5.03,
+          "position": 4.027186
+        },
+        {
+          "width": 796,
+          "height": 217,
+          "secure": true,
+          "elapsed": 5.387,
+          "position": 4.385749
+        },
+        {
+          "width": 384,
+          "height": 640,
+          "secure": true,
+          "elapsed": 6.12,
+          "position": 5.108934
+        }
+      ],
+      "pcm": {
+        "first_packet_s": 0.010498,
+        "last_packet_s": 13.996314,
+        "max_packet_gap_s": 0.015,
+        "decoded_seconds": 13.983,
+        "requested_seconds": 14,
+        "events_s": {
+          "play": 0.754,
+          "reader": 2.431,
+          "native": 4.879,
+          "return": 6.751,
+          "pause": 7.875,
+          "paused": 8.309
+        },
+        "coverage_fraction": 0.9988,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 616634,
+        "channels": 2,
+        "signal_dbfs": {
+          "730": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 1236,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "package": "app.bruma.browser.prueba",
+      "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+      "private": true,
+      "android": 17
+    }
+  },
+  "reader_reference": {
+    "normal": {
+      "observations": 78,
+      "reading_samples": 25,
+      "paused_samples": 31,
+      "advance_seconds": 4.322,
+      "paused_drift_seconds": 0.0,
+      "during": [
+        1.627879,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "before_return": [
+        5.94999,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "paused": [
+        7.210452,
+        true,
+        true,
+        0,
+        1,
+        true
+      ],
+      "loads": {
+        "document": 1
+      },
+      "scroll_restored": true,
+      "native_reader": true,
+      "rotation": [
+        {
+          "width": 384,
+          "height": 640,
+          "secure": false,
+          "elapsed": 4.963,
+          "position": 4.149784
+        },
+        {
+          "width": 796,
+          "height": 217,
+          "secure": false,
+          "elapsed": 5.324,
+          "position": 4.508572
+        },
+        {
+          "width": 384,
+          "height": 640,
+          "secure": false,
+          "elapsed": 6.224,
+          "position": 5.407982
+        }
+      ],
+      "pcm": {
+        "first_packet_s": 0.001477,
+        "last_packet_s": 13.992557,
+        "max_packet_gap_s": 0.015,
+        "decoded_seconds": 13.989,
+        "requested_seconds": 14,
+        "events_s": {
+          "play": 0.759,
+          "reader": 2.431,
+          "native": 4.887,
+          "return": 6.833,
+          "pause": 7.962,
+          "paused": 8.389
+        },
+        "coverage_fraction": 0.9992,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 616899,
+        "channels": 2,
+        "signal_dbfs": {
+          "730": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 1238,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "reference": {
+        "original_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+        "reference_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+        "original_audio_streams": 1,
+        "reference_audio_streams": 0
+      },
+      "package": "app.bruma.browser.prueba",
+      "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+      "private": false,
+      "android": 17
+    },
+    "privada": {
+      "observations": 77,
+      "reading_samples": 25,
+      "paused_samples": 30,
+      "advance_seconds": 4.32,
+      "paused_drift_seconds": 0.0,
+      "during": [
+        1.665843,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "before_return": [
+        5.985878,
+        false,
+        true,
+        0,
+        0,
+        true
+      ],
+      "paused": [
+        7.262246,
+        true,
+        true,
+        0,
+        1,
+        true
+      ],
+      "loads": {
+        "document": 1
+      },
+      "scroll_restored": true,
+      "native_reader": true,
+      "rotation": [
+        {
+          "width": 384,
+          "height": 640,
+          "secure": true,
+          "elapsed": 4.996,
+          "position": 4.186619
+        },
+        {
+          "width": 796,
+          "height": 217,
+          "secure": true,
+          "elapsed": 5.356,
+          "position": 4.545993
+        },
+        {
+          "width": 384,
+          "height": 640,
+          "secure": true,
+          "elapsed": 6.254,
+          "position": 5.446324
+        }
+      ],
+      "pcm": {
+        "first_packet_s": 0.003092,
+        "last_packet_s": 13.998611,
+        "max_packet_gap_s": 0.015,
+        "decoded_seconds": 13.993,
+        "requested_seconds": 14,
+        "events_s": {
+          "play": 0.755,
+          "reader": 2.415,
+          "native": 4.848,
+          "return": 6.881,
+          "pause": 8.015,
+          "paused": 8.447
+        },
+        "coverage_fraction": 0.9995,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 617097,
+        "channels": 2,
+        "signal_dbfs": {
+          "730": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 1237,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "reference": {
+        "original_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+        "reference_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+        "original_audio_streams": 1,
+        "reference_audio_streams": 0
+      },
+      "package": "app.bruma.browser.prueba",
+      "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+      "private": true,
+      "android": 17
+    }
+  },
+  "measurements": [
+    [
+      {
+        "observations": 78,
+        "reading_samples": 24,
+        "paused_samples": 31,
+        "advance_seconds": 4.14,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.784344,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.924059,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          7.21279,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 4.933,
+            "position": 4.124077
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": true,
+            "elapsed": 5.293,
+            "position": 4.48399
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 6.193,
+            "position": 5.384297
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.008118,
+          "last_packet_s": 13.993317,
+          "max_packet_gap_s": 0.015,
+          "decoded_seconds": 13.982,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.759,
+            "reader": 2.438,
+            "native": 4.904,
+            "return": 6.844,
+            "pause": 7.96,
+            "paused": 8.384
+          },
+          "coverage_fraction": 0.9987,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 616623,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1237,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.000227,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 66,
+                "samples_per_channel": 33286,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.008345,
+                "last_packet_s": 0.752455
+              },
+              {
+                "stage": "play",
+                "packets": 150,
+                "samples_per_channel": 74138,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.767522,
+                "last_packet_s": 2.435233
+              },
+              {
+                "stage": "reader",
+                "packets": 217,
+                "samples_per_channel": 108712,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.448186,
+                "last_packet_s": 4.902887
+              },
+              {
+                "stage": "native",
+                "packets": 174,
+                "samples_per_channel": 85400,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.913924,
+                "last_packet_s": 6.841456
+              },
+              {
+                "stage": "return",
+                "packets": 97,
+                "samples_per_channel": 48819,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.85253,
+                "last_packet_s": 7.949554
+              },
+              {
+                "stage": "pause",
+                "packets": 39,
+                "samples_per_channel": 19078,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 7.960413,
+                "last_packet_s": 8.382587
+              },
+              {
+                "stage": "paused",
+                "packets": 494,
+                "samples_per_channel": 247190,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.3933,
+                "last_packet_s": 13.993544
+              }
+            ]
+          }
+        },
+        "reference": {
+          "original_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "reference_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "original_audio_streams": 1,
+          "reference_audio_streams": 0
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": true,
+        "android": 17
+      },
+      {
+        "observations": 78,
+        "reading_samples": 25,
+        "paused_samples": 31,
+        "advance_seconds": 4.321,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.463378,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.783905,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          7.065402,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 4.986,
+            "position": 3.985407
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": true,
+            "elapsed": 5.344,
+            "position": 4.34295
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 6.244,
+            "position": 5.243164
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.007959,
+          "last_packet_s": 13.995189,
+          "max_packet_gap_s": 0.016,
+          "decoded_seconds": 13.984,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.754,
+            "reader": 2.43,
+            "native": 4.874,
+            "return": 6.874,
+            "pause": 8.004,
+            "paused": 8.429
+          },
+          "coverage_fraction": 0.9989,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 616716,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1235,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.000262,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 66,
+                "samples_per_channel": 33085,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.008221,
+                "last_packet_s": 0.747727
+              },
+              {
+                "stage": "play",
+                "packets": 147,
+                "samples_per_channel": 74058,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.758272,
+                "last_packet_s": 2.428646
+              },
+              {
+                "stage": "reader",
+                "packets": 215,
+                "samples_per_channel": 107667,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.442399,
+                "last_packet_s": 4.872407
+              },
+              {
+                "stage": "native",
+                "packets": 178,
+                "samples_per_channel": 87822,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.885228,
+                "last_packet_s": 6.865885
+              },
+              {
+                "stage": "return",
+                "packets": 100,
+                "samples_per_channel": 49643,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.877716,
+                "last_packet_s": 7.992742
+              },
+              {
+                "stage": "pause",
+                "packets": 39,
+                "samples_per_channel": 19023,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.004023,
+                "last_packet_s": 8.42451
+              },
+              {
+                "stage": "paused",
+                "packets": 490,
+                "samples_per_channel": 245418,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.435138,
+                "last_packet_s": 13.995451
+              }
+            ]
+          }
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": true,
+        "android": 17
+      },
+      {
+        "observations": 78,
+        "reading_samples": 23,
+        "paused_samples": 32,
+        "advance_seconds": 3.961,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.563722,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.524393,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          6.808457,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 4.916,
+            "position": 3.904749
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": false,
+            "elapsed": 5.276,
+            "position": 4.26477
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 6.018,
+            "position": 4.984747
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.00718,
+          "last_packet_s": 13.990788,
+          "max_packet_gap_s": 0.022,
+          "decoded_seconds": 13.981,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.758,
+            "reader": 2.446,
+            "native": 4.899,
+            "return": 6.633,
+            "pause": 7.76,
+            "paused": 8.19
+          },
+          "coverage_fraction": 0.9986,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 616550,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1219,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.000424,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 67,
+                "samples_per_channel": 33387,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.007604,
+                "last_packet_s": 0.754462
+              },
+              {
+                "stage": "play",
+                "packets": 150,
+                "samples_per_channel": 74003,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.765487,
+                "last_packet_s": 2.434079
+              },
+              {
+                "stage": "reader",
+                "packets": 217,
+                "samples_per_channel": 108531,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.446327,
+                "last_packet_s": 4.897722
+              },
+              {
+                "stage": "native",
+                "packets": 152,
+                "samples_per_channel": 76356,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.912131,
+                "last_packet_s": 6.63094
+              },
+              {
+                "stage": "return",
+                "packets": 97,
+                "samples_per_channel": 49332,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.64393,
+                "last_packet_s": 7.750678
+              },
+              {
+                "stage": "pause",
+                "packets": 39,
+                "samples_per_channel": 19338,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 7.764884,
+                "last_packet_s": 8.189659
+              },
+              {
+                "stage": "paused",
+                "packets": 497,
+                "samples_per_channel": 255603,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.200948,
+                "last_packet_s": 13.991212
+              }
+            ]
+          }
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": false,
+        "android": 17
+      },
+      {
+        "observations": 78,
+        "reading_samples": 24,
+        "paused_samples": 31,
+        "advance_seconds": 4.14,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.701424,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.841054,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          7.130682,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 5.041,
+            "position": 4.221808
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": false,
+            "elapsed": 5.401,
+            "position": 4.580929
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 6.125,
+            "position": 5.300947
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.010821,
+          "last_packet_s": 13.998698,
+          "max_packet_gap_s": 0.015,
+          "decoded_seconds": 13.985,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.754,
+            "reader": 2.443,
+            "native": 4.893,
+            "return": 6.754,
+            "pause": 7.88,
+            "paused": 8.306
+          },
+          "coverage_fraction": 0.9989,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 616732,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1237,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.000172,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 66,
+                "samples_per_channel": 33057,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.010993,
+                "last_packet_s": 0.750262
+              },
+              {
+                "stage": "play",
+                "packets": 150,
+                "samples_per_channel": 74428,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.760821,
+                "last_packet_s": 2.439631
+              },
+              {
+                "stage": "reader",
+                "packets": 216,
+                "samples_per_channel": 107648,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.450747,
+                "last_packet_s": 4.883011
+              },
+              {
+                "stage": "native",
+                "packets": 166,
+                "samples_per_channel": 82002,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.894147,
+                "last_packet_s": 6.744448
+              },
+              {
+                "stage": "return",
+                "packets": 100,
+                "samples_per_channel": 49659,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.755331,
+                "last_packet_s": 7.871613
+              },
+              {
+                "stage": "pause",
+                "packets": 39,
+                "samples_per_channel": 18745,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 7.881716,
+                "last_packet_s": 8.297154
+              },
+              {
+                "stage": "paused",
+                "packets": 500,
+                "samples_per_channel": 251193,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.309082,
+                "last_packet_s": 13.99887
+              }
+            ]
+          }
+        },
+        "reference": {
+          "original_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "reference_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "original_audio_streams": 1,
+          "reference_audio_streams": 0
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": false,
+        "android": 17
+      }
+    ],
+    [
+      {
+        "observations": 78,
+        "reading_samples": 24,
+        "paused_samples": 32,
+        "advance_seconds": 4.139,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.631989,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.770893,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          7.047303,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 4.959,
+            "position": 4.151099
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": false,
+            "elapsed": 5.32,
+            "position": 4.510601
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 6.042,
+            "position": 5.230613
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.005925,
+          "last_packet_s": 13.987434,
+          "max_packet_gap_s": 0.015,
+          "decoded_seconds": 13.98,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.751,
+            "reader": 2.428,
+            "native": 4.892,
+            "return": 6.682,
+            "pause": 7.801,
+            "paused": 8.225
+          },
+          "coverage_fraction": 0.9985,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 616499,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1235,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.000175,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 65,
+                "samples_per_channel": 33283,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.0061,
+                "last_packet_s": 0.749674
+              },
+              {
+                "stage": "play",
+                "packets": 148,
+                "samples_per_channel": 73641,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.760831,
+                "last_packet_s": 2.421245
+              },
+              {
+                "stage": "reader",
+                "packets": 220,
+                "samples_per_channel": 108467,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.431916,
+                "last_packet_s": 4.883295
+              },
+              {
+                "stage": "native",
+                "packets": 160,
+                "samples_per_channel": 78954,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.894368,
+                "last_packet_s": 6.675429
+              },
+              {
+                "stage": "return",
+                "packets": 100,
+                "samples_per_channel": 49301,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.685816,
+                "last_packet_s": 7.79442
+              },
+              {
+                "stage": "pause",
+                "packets": 38,
+                "samples_per_channel": 18930,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 7.805921,
+                "last_packet_s": 8.224048
+              },
+              {
+                "stage": "paused",
+                "packets": 504,
+                "samples_per_channel": 253923,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.236137,
+                "last_packet_s": 13.987609
+              }
+            ]
+          }
+        },
+        "reference": {
+          "original_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "reference_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "original_audio_streams": 1,
+          "reference_audio_streams": 0
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": false,
+        "android": 17
+      },
+      {
+        "observations": 77,
+        "reading_samples": 24,
+        "paused_samples": 31,
+        "advance_seconds": 4.14,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.501596,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.642013,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          6.931078,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 5.029,
+            "position": 4.021032
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": false,
+            "elapsed": 5.39,
+            "position": 4.380919
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": false,
+            "elapsed": 6.114,
+            "position": 5.100947
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.002352,
+          "last_packet_s": 13.999066,
+          "max_packet_gap_s": 0.015,
+          "decoded_seconds": 13.994,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.753,
+            "reader": 2.433,
+            "native": 4.888,
+            "return": 6.756,
+            "pause": 7.88,
+            "paused": 8.312
+          },
+          "coverage_fraction": 0.9995,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 617120,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1235,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.000159,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 67,
+                "samples_per_channel": 33089,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.002511,
+                "last_packet_s": 0.7425
+              },
+              {
+                "stage": "play",
+                "packets": 148,
+                "samples_per_channel": 74059,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.753162,
+                "last_packet_s": 2.423449
+              },
+              {
+                "stage": "reader",
+                "packets": 218,
+                "samples_per_channel": 108517,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.433509,
+                "last_packet_s": 4.886756
+              },
+              {
+                "stage": "native",
+                "packets": 166,
+                "samples_per_channel": 82334,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.897734,
+                "last_packet_s": 6.755623
+              },
+              {
+                "stage": "return",
+                "packets": 98,
+                "samples_per_channel": 49042,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.767312,
+                "last_packet_s": 7.868719
+              },
+              {
+                "stage": "pause",
+                "packets": 39,
+                "samples_per_channel": 19273,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 7.880051,
+                "last_packet_s": 8.30617
+              },
+              {
+                "stage": "paused",
+                "packets": 499,
+                "samples_per_channel": 250806,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.316716,
+                "last_packet_s": 13.999225
+              }
+            ]
+          }
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": false,
+        "android": 17
+      },
+      {
+        "observations": 77,
+        "reading_samples": 25,
+        "paused_samples": 30,
+        "advance_seconds": 4.32,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.477143,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.796842,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          7.09853,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 5.018,
+            "position": 3.997027
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": true,
+            "elapsed": 5.377,
+            "position": 4.356823
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 6.277,
+            "position": 5.257329
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.010848,
+          "last_packet_s": 13.996716,
+          "max_packet_gap_s": 0.016,
+          "decoded_seconds": 13.982,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.757,
+            "reader": 2.434,
+            "native": 4.864,
+            "return": 6.925,
+            "pause": 8.052,
+            "paused": 8.48
+          },
+          "coverage_fraction": 0.9987,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 616602,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1238,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.0003,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 66,
+                "samples_per_channel": 32948,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.011148,
+                "last_packet_s": 0.74898
+              },
+              {
+                "stage": "play",
+                "packets": 149,
+                "samples_per_channel": 73916,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.759174,
+                "last_packet_s": 2.426878
+              },
+              {
+                "stage": "reader",
+                "packets": 215,
+                "samples_per_channel": 107298,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.438062,
+                "last_packet_s": 4.862333
+              },
+              {
+                "stage": "native",
+                "packets": 183,
+                "samples_per_channel": 90273,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.873188,
+                "last_packet_s": 6.911293
+              },
+              {
+                "stage": "return",
+                "packets": 100,
+                "samples_per_channel": 49885,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.925277,
+                "last_packet_s": 8.043638
+              },
+              {
+                "stage": "pause",
+                "packets": 39,
+                "samples_per_channel": 19213,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.055228,
+                "last_packet_s": 8.479642
+              },
+              {
+                "stage": "paused",
+                "packets": 486,
+                "samples_per_channel": 243069,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.490117,
+                "last_packet_s": 13.997016
+              }
+            ]
+          }
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": true,
+        "android": 17
+      },
+      {
+        "observations": 78,
+        "reading_samples": 24,
+        "paused_samples": 32,
+        "advance_seconds": 4.14,
+        "paused_drift_seconds": 0.0,
+        "during": [
+          1.76093,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "before_return": [
+          5.900844,
+          false,
+          true,
+          0,
+          0,
+          true
+        ],
+        "paused": [
+          7.145974,
+          true,
+          true,
+          0,
+          1,
+          true
+        ],
+        "loads": {
+          "document": 1
+        },
+        "scroll_restored": true,
+        "native_reader": true,
+        "rotation": [
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 4.926,
+            "position": 4.100661
+          },
+          {
+            "width": 796,
+            "height": 217,
+            "secure": true,
+            "elapsed": 5.288,
+            "position": 4.461185
+          },
+          {
+            "width": 384,
+            "height": 640,
+            "secure": true,
+            "elapsed": 6.188,
+            "position": 5.3607
+          }
+        ],
+        "pcm": {
+          "first_packet_s": 0.003256,
+          "last_packet_s": 13.999669,
+          "max_packet_gap_s": 0.015,
+          "decoded_seconds": 13.996,
+          "requested_seconds": 14,
+          "events_s": {
+            "play": 0.758,
+            "reader": 2.436,
+            "native": 4.888,
+            "return": 6.794,
+            "pause": 7.918,
+            "paused": 8.345
+          },
+          "coverage_fraction": 0.9997,
+          "sparse": false,
+          "peak_dbfs": -180.0,
+          "rms_dbfs": -180.0,
+          "samples_per_channel": 617219,
+          "channels": 2,
+          "signal_dbfs": {
+            "730": -180.0
+          },
+          "all_samples_zero": true,
+          "format": "s16le",
+          "rate": 44100,
+          "packets": 1239,
+          "peak_int": 0,
+          "nonzero_samples": 0,
+          "by_packet": {
+            "origin_delay_s": 0.000442,
+            "stages": [
+              {
+                "stage": "before",
+                "packets": 67,
+                "samples_per_channel": 33488,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.003698,
+                "last_packet_s": 0.750281
+              },
+              {
+                "stage": "play",
+                "packets": 149,
+                "samples_per_channel": 74189,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 0.760606,
+                "last_packet_s": 2.434215
+              },
+              {
+                "stage": "reader",
+                "packets": 217,
+                "samples_per_channel": 107939,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 2.446139,
+                "last_packet_s": 4.884133
+              },
+              {
+                "stage": "native",
+                "packets": 170,
+                "samples_per_channel": 84051,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 4.898299,
+                "last_packet_s": 6.791966
+              },
+              {
+                "stage": "return",
+                "packets": 99,
+                "samples_per_channel": 49313,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 6.803783,
+                "last_packet_s": 7.911305
+              },
+              {
+                "stage": "pause",
+                "packets": 39,
+                "samples_per_channel": 18927,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 7.922479,
+                "last_packet_s": 8.340904
+              },
+              {
+                "stage": "paused",
+                "packets": 498,
+                "samples_per_channel": 249312,
+                "peak_int": 0,
+                "nonzero_samples": 0,
+                "first_packet_s": 8.351533,
+                "last_packet_s": 14.000111
+              }
+            ]
+          }
+        },
+        "reference": {
+          "original_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "reference_video_sha256": "a190f1b9e13379c1d290d5ac2fb26ca0d192c0c532bf94bc9c5c00305235270c",
+          "original_audio_streams": 1,
+          "reference_audio_streams": 0
+        },
+        "package": "app.bruma.browser.prueba",
+        "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+        "private": true,
+        "android": 17
+      }
+    ]
+  ],
+  "static_reference": {
+    "first_packet_s": 0.003,
+    "last_packet_s": 72.008,
+    "max_packet_gap_s": 0.037,
+    "decoded_seconds": 71.935,
+    "requested_seconds": 72,
+    "events_s": {
+      "first": 5.052,
+      "last": 69.036
+    },
+    "coverage_fraction": 0.9991,
+    "sparse": false,
+    "peak_dbfs": -82.4,
+    "rms_dbfs": -136.8,
+    "samples_per_channel": 3172352,
+    "channels": 2,
+    "signal_dbfs": {
+      "537": -131.2,
+      "730": -133.0,
+      "953": -136.2,
+      "1191": -131.2
+    },
+    "all_samples_zero": false,
+    "pcm_s16": {
+      "first_packet_s": 0.010317,
+      "last_packet_s": 71.997162,
+      "max_packet_gap_s": 0.023,
+      "decoded_seconds": 71.927,
+      "requested_seconds": 72,
+      "events_s": {
+        "first": 5.052,
+        "last": 69.036
+      },
+      "coverage_fraction": 0.999,
+      "sparse": false,
+      "peak_dbfs": -84.3,
+      "rms_dbfs": -136.5,
+      "samples_per_channel": 3171962,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -131.1,
+        "730": -133.3,
+        "953": -134.9,
+        "1191": -133.7
+      },
+      "all_samples_zero": false,
+      "format": "s16le",
+      "rate": 44100,
+      "packets": 6208,
+      "peak_int": 2,
+      "nonzero_samples": 43,
+      "nonzero_by_10ms": {
+        "33": 33,
+        "56": 10
+      }
+    },
+    "zero_clock": true,
+    "checks_s": [
+      5.052,
+      13.045,
+      21.056,
+      29.045,
+      37.062,
+      45.048,
+      53.048,
+      61.059,
+      69.036
+    ],
+    "static": true
+  },
+  "closed_reference": {
+    "first_packet_s": 0.005,
+    "last_packet_s": 72.006,
+    "max_packet_gap_s": 0.05,
+    "decoded_seconds": 71.912,
+    "requested_seconds": 72,
+    "events_s": {
+      "first": 5.044,
+      "last": 69.044
+    },
+    "coverage_fraction": 0.9988,
+    "sparse": false,
+    "peak_dbfs": -180.0,
+    "rms_dbfs": -180.0,
+    "samples_per_channel": 3171328,
+    "channels": 2,
+    "signal_dbfs": {
+      "537": -180.0,
+      "730": -180.0,
+      "953": -180.0,
+      "1191": -180.0
+    },
+    "all_samples_zero": true,
+    "pcm_s16": {
+      "first_packet_s": 0.010304,
+      "last_packet_s": 71.987815,
+      "max_packet_gap_s": 0.037,
+      "decoded_seconds": 71.904,
+      "requested_seconds": 72,
+      "events_s": {
+        "first": 5.044,
+        "last": 69.044
+      },
+      "coverage_fraction": 0.9987,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 3170973,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "format": "s16le",
+      "rate": 44100,
+      "packets": 6297,
+      "peak_int": 0,
+      "nonzero_samples": 0
+    },
+    "zero_clock": true,
+    "checks_s": [
+      5.044,
+      13.04,
+      21.052,
+      29.033,
+      37.056,
+      45.044,
+      53.029,
+      61.053,
+      69.044
+    ],
+    "static": false
+  }
+}

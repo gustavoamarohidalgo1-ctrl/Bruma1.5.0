@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_size">Letra · %1$d</string>
+    <string name="reading_empty">Sin resultados</string>
+    <string name="reading_position">%1$d de %2$d%3$s</string>
+</resources>

@@ -1,0 +1,3231 @@
+{
+  "initial_apk": {
+    "version": "1.5.0",
+    "version_code": 9,
+    "package": "app.bruma.browser.prueba",
+    "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+    "certificate_sha256": "45517803615814af70b686d7a30cb2d01da4d693c3fe4b83a38a80e22bd94805",
+    "signature_v2": true,
+    "bytes": 12925455,
+    "min_sdk": 26,
+    "target_sdk": 36,
+    "permissions": [
+      "android.permission.INTERNET",
+      "app.bruma.browser.prueba.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "update_from": "3308b6f8bd87cf4a7da71a484e9ce85718139534dce6a689ba845661fe0aa128",
+    "zipalign_16k": true,
+    "elf_load_alignments": {
+      "arm64-v8a": [
+        16384,
+        16384,
+        16384
+      ],
+      "armeabi-v7a": [
+        16384,
+        16384,
+        16384
+      ],
+      "x86_64": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "native_mute": {
+      "writes": 1,
+      "checks": 2,
+      "constant_true": true
+    },
+    "payload_sha256": "523115b28b8305864daedf9a4709274730d467a7ad60e8788ef1491a43191d23",
+    "silence_js_sha256": "4bf6c51a5f605aa67397b12aba37625072947a48c6c6334701aead80b39af4e9",
+    "captions_js_sha256": "9bf71c487f220706e40ac0e594f4b8219e822e80b68d23f96dfc77b8f48c7c8f",
+    "reader_js_sha256": "fbb52bb376b36b28e56a8f1d14bcd5ccd2a2556084b740f21c5383a9af027bce",
+    "pause_js_sha256": "c70667173afb59fdd24bde887b602f0f5c743fd7051330e4d87222e105f67197",
+    "lists": {
+      "easylist": "202612291604",
+      "easylistspanish": "202612291632",
+      "easyprivacy": "202612291604"
+    },
+    "old_toolbar_audio_labels_absent": true,
+    "archive_entries": 63
+  },
+  "before": {
+    "initial": {
+      "webviews": 1,
+      "activities": 1,
+      "pss_kib": 97832,
+      "views": 25,
+      "java_kib": 17496,
+      "native_kib": 26732
+    },
+    "cycles": [
+      {
+        "cycle": 1,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 89617,
+          "views": 50,
+          "java_kib": 3672,
+          "native_kib": 31828
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86789,
+          "views": 25,
+          "java_kib": 2560,
+          "native_kib": 30092
+        }
+      },
+      {
+        "cycle": 2,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 89593,
+          "views": 44,
+          "java_kib": 3120,
+          "native_kib": 32292
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 87837,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 31116
+        }
+      },
+      {
+        "cycle": 3,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 90607,
+          "views": 44,
+          "java_kib": 3104,
+          "native_kib": 33300
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 88855,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 32140
+        }
+      },
+      {
+        "cycle": 4,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 91679,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 34360
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 90027,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 33300
+        }
+      },
+      {
+        "cycle": 5,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 92728,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 35384
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 91072,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 34328
+        }
+      },
+      {
+        "cycle": 6,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 93744,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 36436
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 92156,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 35448
+        }
+      },
+      {
+        "cycle": 7,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 94744,
+          "views": 44,
+          "java_kib": 3104,
+          "native_kib": 37444
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 93099,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 36380
+        }
+      },
+      {
+        "cycle": 8,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 95812,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 38484
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 94160,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 37432
+        }
+      },
+      {
+        "cycle": 9,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 96772,
+          "views": 44,
+          "java_kib": 3104,
+          "native_kib": 39452
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 95192,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 38464
+        }
+      },
+      {
+        "cycle": 10,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97641,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 40452
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 96041,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 39452
+        }
+      },
+      {
+        "cycle": 11,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98709,
+          "views": 44,
+          "java_kib": 3104,
+          "native_kib": 41528
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 97073,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 40484
+        }
+      },
+      {
+        "cycle": 12,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98081,
+          "views": 44,
+          "java_kib": 2504,
+          "native_kib": 41488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 98077,
+          "views": 25,
+          "java_kib": 2464,
+          "native_kib": 41524
+        }
+      },
+      {
+        "cycle": 13,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 100773,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 43572
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 99181,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 42576
+        }
+      },
+      {
+        "cycle": 14,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 101861,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 44644
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 100225,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 43604
+        }
+      },
+      {
+        "cycle": 15,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 101821,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 45628
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 100249,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 44648
+        }
+      },
+      {
+        "cycle": 16,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 102865,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 46664
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 101205,
+          "views": 25,
+          "java_kib": 2440,
+          "native_kib": 45668
+        }
+      },
+      {
+        "cycle": 17,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 103889,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 47684
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 102293,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 46676
+        }
+      },
+      {
+        "cycle": 18,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 104938,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 48720
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 103358,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 47728
+        }
+      },
+      {
+        "cycle": 19,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 106550,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 49700
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 104346,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 48720
+        }
+      },
+      {
+        "cycle": 20,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 107562,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 50720
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 105969,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 49724
+        }
+      },
+      {
+        "cycle": 21,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 108645,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 51792
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 107033,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 50780
+        }
+      },
+      {
+        "cycle": 22,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 108973,
+          "views": 44,
+          "java_kib": 3104,
+          "native_kib": 52752
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 106909,
+          "views": 25,
+          "java_kib": 2312,
+          "native_kib": 51484
+        }
+      },
+      {
+        "cycle": 23,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 110057,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 53836
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 108477,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 52840
+        }
+      },
+      {
+        "cycle": 24,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 111077,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 54852
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 109513,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 53872
+        }
+      },
+      {
+        "cycle": 25,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 112121,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 55896
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 110537,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 54896
+        }
+      },
+      {
+        "cycle": 26,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 113085,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 56856
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 111541,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 55900
+        }
+      },
+      {
+        "cycle": 27,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 114777,
+          "views": 44,
+          "java_kib": 3108,
+          "native_kib": 57920
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 113261,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 56996
+        }
+      },
+      {
+        "cycle": 28,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 115934,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 59084
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 114310,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 58056
+        }
+      },
+      {
+        "cycle": 29,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 116938,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 60080
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 115394,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 59132
+        }
+      },
+      {
+        "cycle": 30,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 117378,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 61148
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 115799,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 60160
+        }
+      },
+      {
+        "cycle": 31,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 118318,
+          "views": 44,
+          "java_kib": 3104,
+          "native_kib": 62104
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 116842,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 61208
+        }
+      },
+      {
+        "cycle": 32,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 120238,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 63144
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 118690,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 62184
+        }
+      },
+      {
+        "cycle": 33,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 121118,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 64088
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 119510,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 63068
+        }
+      },
+      {
+        "cycle": 34,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 122295,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 65228
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 120583,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 64096
+        }
+      },
+      {
+        "cycle": 35,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 123095,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 66012
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 121551,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 65060
+        }
+      },
+      {
+        "cycle": 36,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 124143,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 67060
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 122607,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 66116
+        }
+      },
+      {
+        "cycle": 37,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 125863,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 68152
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 123695,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 67216
+        }
+      },
+      {
+        "cycle": 38,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 126875,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 69164
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 125343,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 68232
+        }
+      },
+      {
+        "cycle": 39,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 126155,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 68444
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 123663,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 66552
+        }
+      },
+      {
+        "cycle": 40,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 125075,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 67984
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 123047,
+          "views": 25,
+          "java_kib": 2316,
+          "native_kib": 66760
+        }
+      },
+      {
+        "cycle": 41,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 125823,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 68744
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 124371,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 67880
+        }
+      },
+      {
+        "cycle": 42,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 126569,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 69488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 125135,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 68636
+        }
+      },
+      {
+        "cycle": 43,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 127217,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 70124
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 125733,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 69224
+        }
+      },
+      {
+        "cycle": 44,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 128573,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 70844
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 126445,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 69944
+        }
+      },
+      {
+        "cycle": 45,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 129409,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 71684
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 127905,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 70776
+        }
+      },
+      {
+        "cycle": 46,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 130209,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 72484
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 128709,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 71580
+        }
+      },
+      {
+        "cycle": 47,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 130537,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 73420
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 128949,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 72432
+        }
+      },
+      {
+        "cycle": 48,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 129845,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 72732
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 127397,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 70876
+        }
+      },
+      {
+        "cycle": 49,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 129461,
+          "views": 44,
+          "java_kib": 3120,
+          "native_kib": 72340
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 127973,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 71448
+        }
+      },
+      {
+        "cycle": 50,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 130113,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 73004
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 128649,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 72124
+        }
+      },
+      {
+        "cycle": 51,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 131405,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 73664
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 129261,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 72772
+        }
+      },
+      {
+        "cycle": 52,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 132157,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 74416
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 130705,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 73560
+        }
+      },
+      {
+        "cycle": 53,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 132861,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 75124
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 130865,
+          "views": 25,
+          "java_kib": 2320,
+          "native_kib": 73924
+        }
+      },
+      {
+        "cycle": 54,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 133061,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 75940
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 131561,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 75040
+        }
+      },
+      {
+        "cycle": 55,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 133873,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 76760
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 132389,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 75864
+        }
+      },
+      {
+        "cycle": 56,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 134769,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 77656
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 133221,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 76696
+        }
+      },
+      {
+        "cycle": 57,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 135765,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 78648
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 134213,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 77680
+        }
+      },
+      {
+        "cycle": 58,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 136333,
+          "views": 44,
+          "java_kib": 3120,
+          "native_kib": 77932
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 133565,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 76176
+        }
+      },
+      {
+        "cycle": 59,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 136305,
+          "views": 44,
+          "java_kib": 3112,
+          "native_kib": 77704
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 134893,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 76888
+        }
+      },
+      {
+        "cycle": 60,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 137001,
+          "views": 44,
+          "java_kib": 3116,
+          "native_kib": 78404
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 135581,
+          "views": 25,
+          "java_kib": 2524,
+          "native_kib": 77580
+        }
+      }
+    ],
+    "document_loads": 1,
+    "page_restored": true,
+    "idle_after_15s": {
+      "webviews": 1,
+      "activities": 1,
+      "pss_kib": 136779,
+      "views": 25,
+      "java_kib": 4448,
+      "native_kib": 77312
+    },
+    "android": 17,
+    "private": false,
+    "package": "app.bruma.browser.prueba",
+    "sha256": "0b5a64817518a8b0d20782945c747a6b85a9de88725a88a4ea60233199bb4fa8",
+    "paragraphs": 450,
+    "document_sha256": "8d72ac3ffb8d1128a807ae6b308a0e0fee9389e7ef3b0a84579da819bf7247a3",
+    "target": 221
+  },
+  "after": {
+    "initial": {
+      "webviews": 1,
+      "activities": 1,
+      "pss_kib": 97358,
+      "views": 25,
+      "java_kib": 17472,
+      "native_kib": 26768
+    },
+    "cycles": [
+      {
+        "cycle": 1,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86901,
+          "views": 50,
+          "java_kib": 3612,
+          "native_kib": 29936
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84422,
+          "views": 25,
+          "java_kib": 2560,
+          "native_kib": 28476
+        }
+      },
+      {
+        "cycle": 2,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85841,
+          "views": 44,
+          "java_kib": 3064,
+          "native_kib": 29368
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84469,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28548
+        }
+      },
+      {
+        "cycle": 3,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85837,
+          "views": 44,
+          "java_kib": 3044,
+          "native_kib": 29384
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84549,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28600
+        }
+      },
+      {
+        "cycle": 4,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85909,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29416
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84609,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28632
+        }
+      },
+      {
+        "cycle": 5,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85985,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29468
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84673,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28692
+        }
+      },
+      {
+        "cycle": 6,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85989,
+          "views": 44,
+          "java_kib": 3044,
+          "native_kib": 29516
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84673,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28732
+        }
+      },
+      {
+        "cycle": 7,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85989,
+          "views": 44,
+          "java_kib": 3056,
+          "native_kib": 29504
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84693,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28752
+        }
+      },
+      {
+        "cycle": 8,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85985,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29508
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84733,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28792
+        }
+      },
+      {
+        "cycle": 9,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85989,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29508
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84589,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28640
+        }
+      },
+      {
+        "cycle": 10,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85846,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84586,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28768
+        }
+      },
+      {
+        "cycle": 11,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85882,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29516
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84638,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28812
+        }
+      },
+      {
+        "cycle": 12,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85874,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84646,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28796
+        }
+      },
+      {
+        "cycle": 13,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85894,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29512
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84650,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28804
+        }
+      },
+      {
+        "cycle": 14,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85882,
+          "views": 44,
+          "java_kib": 3040,
+          "native_kib": 29508
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84650,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28804
+        }
+      },
+      {
+        "cycle": 15,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85062,
+          "views": 44,
+          "java_kib": 3044,
+          "native_kib": 29492
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83798,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28760
+        }
+      },
+      {
+        "cycle": 16,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85107,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29512
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83859,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28792
+        }
+      },
+      {
+        "cycle": 17,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85080,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29468
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83868,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28792
+        }
+      },
+      {
+        "cycle": 18,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85088,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29484
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83844,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28768
+        }
+      },
+      {
+        "cycle": 19,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85088,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29496
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83872,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28804
+        }
+      },
+      {
+        "cycle": 20,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85708,
+          "views": 44,
+          "java_kib": 3044,
+          "native_kib": 29484
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83880,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28820
+        }
+      },
+      {
+        "cycle": 21,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85716,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84440,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28748
+        }
+      },
+      {
+        "cycle": 22,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85720,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84492,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28800
+        }
+      },
+      {
+        "cycle": 23,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85096,
+          "views": 44,
+          "java_kib": 3040,
+          "native_kib": 29492
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83864,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28776
+        }
+      },
+      {
+        "cycle": 24,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85092,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29480
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83880,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28800
+        }
+      },
+      {
+        "cycle": 25,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85229,
+          "views": 44,
+          "java_kib": 3040,
+          "native_kib": 29640
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83933,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28860
+        }
+      },
+      {
+        "cycle": 26,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85189,
+          "views": 44,
+          "java_kib": 3044,
+          "native_kib": 29592
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83993,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28920
+        }
+      },
+      {
+        "cycle": 27,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85189,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29588
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83961,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28888
+        }
+      },
+      {
+        "cycle": 28,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85833,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29596
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83981,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28916
+        }
+      },
+      {
+        "cycle": 29,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85818,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29580
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84590,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28892
+        }
+      },
+      {
+        "cycle": 30,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85798,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29560
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84550,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28852
+        }
+      },
+      {
+        "cycle": 31,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85162,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29556
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 83922,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28848
+        }
+      },
+      {
+        "cycle": 32,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86034,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29552
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84862,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28912
+        }
+      },
+      {
+        "cycle": 33,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85966,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29552
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84774,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28892
+        }
+      },
+      {
+        "cycle": 34,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84754,
+          "views": 44,
+          "java_kib": 2504,
+          "native_kib": 28868
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84742,
+          "views": 25,
+          "java_kib": 2464,
+          "native_kib": 28884
+        }
+      },
+      {
+        "cycle": 35,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86674,
+          "views": 44,
+          "java_kib": 3060,
+          "native_kib": 29588
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84814,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28904
+        }
+      },
+      {
+        "cycle": 36,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86674,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29596
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85462,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28924
+        }
+      },
+      {
+        "cycle": 37,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86686,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29600
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85310,
+          "views": 25,
+          "java_kib": 2516,
+          "native_kib": 28764
+        }
+      },
+      {
+        "cycle": 38,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85926,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29456
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84758,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28824
+        }
+      },
+      {
+        "cycle": 39,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85950,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84750,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28816
+        }
+      },
+      {
+        "cycle": 40,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85946,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29480
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84746,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28812
+        }
+      },
+      {
+        "cycle": 41,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85934,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29468
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84766,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28832
+        }
+      },
+      {
+        "cycle": 42,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85922,
+          "views": 44,
+          "java_kib": 3056,
+          "native_kib": 29460
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84722,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28788
+        }
+      },
+      {
+        "cycle": 43,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86545,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29456
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84717,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28792
+        }
+      },
+      {
+        "cycle": 44,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86561,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29460
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85365,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28800
+        }
+      },
+      {
+        "cycle": 45,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86541,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29444
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85384,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28800
+        }
+      },
+      {
+        "cycle": 46,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85933,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29464
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84733,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28788
+        }
+      },
+      {
+        "cycle": 47,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85941,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29468
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84733,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28788
+        }
+      },
+      {
+        "cycle": 48,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85933,
+          "views": 44,
+          "java_kib": 3056,
+          "native_kib": 29448
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84725,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28776
+        }
+      },
+      {
+        "cycle": 49,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85933,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29464
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84765,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28816
+        }
+      },
+      {
+        "cycle": 50,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86557,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29452
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84741,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28800
+        }
+      },
+      {
+        "cycle": 51,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86593,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85429,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28856
+        }
+      },
+      {
+        "cycle": 52,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86601,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29492
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85365,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28792
+        }
+      },
+      {
+        "cycle": 53,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85981,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29496
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84781,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28828
+        }
+      },
+      {
+        "cycle": 54,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86057,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29576
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84789,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28836
+        }
+      },
+      {
+        "cycle": 55,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85965,
+          "views": 44,
+          "java_kib": 3048,
+          "native_kib": 29488
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84757,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28804
+        }
+      },
+      {
+        "cycle": 56,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86005,
+          "views": 44,
+          "java_kib": 3056,
+          "native_kib": 29512
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84801,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28840
+        }
+      },
+      {
+        "cycle": 57,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86021,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29532
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84817,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28856
+        }
+      },
+      {
+        "cycle": 58,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86653,
+          "views": 44,
+          "java_kib": 3056,
+          "native_kib": 29528
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 84685,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28728
+        }
+      },
+      {
+        "cycle": 59,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86593,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29472
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85409,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28824
+        }
+      },
+      {
+        "cycle": 60,
+        "visible": [
+          221,
+          222,
+          223,
+          224
+        ],
+        "secure": false,
+        "reading": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 86577,
+          "views": 44,
+          "java_kib": 3052,
+          "native_kib": 29456
+        },
+        "page": {
+          "webviews": 1,
+          "activities": 1,
+          "pss_kib": 85401,
+          "views": 25,
+          "java_kib": 2520,
+          "native_kib": 28816
+        }
+      }
+    ],
+    "document_loads": 1,
+    "page_restored": true,
+    "idle_after_15s": {
+      "webviews": 1,
+      "activities": 1,
+      "pss_kib": 86632,
+      "views": 25,
+      "java_kib": 4428,
+      "native_kib": 28604
+    },
+    "android": 17,
+    "private": false,
+    "package": "app.bruma.browser.prueba",
+    "sha256": "bffa5da737eaa6e88aa828e0cd647129d48d108ba786c4f4264b374942446681",
+    "paragraphs": 450,
+    "document_sha256": "8d72ac3ffb8d1128a807ae6b308a0e0fee9389e7ef3b0a84579da819bf7247a3",
+    "target": 221
+  }
+}

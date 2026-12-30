@@ -1,0 +1,1868 @@
+{
+  "android": "17",
+  "api": 37,
+  "abi": "arm64-v8a",
+  "provider": "Current WebView package (name, version): (com.android.webview, 149.0.7827.5)",
+  "functional": {
+    "passed": 39,
+    "failed": 0,
+    "tests": [
+      "BrowserTest.newWindowPopupAndRedirectRemainSilent",
+      "BrowserTest.privateModeHasItsOwnCookiesAndAudioGuard",
+      "BrowserTest.intentAndBlockedSchemes",
+      "BrowserTest.privateSelectorAndSessionAreProtected",
+      "BrowserTest.restoreAndFreezeCheckEachSurface",
+      "BrowserTest.engineAndCosmeticsAreAvailableOffline",
+      "BrowserTest.nativeFactoryIsMutedBeforeAnyDocument",
+      "BrowserTest.audioGuardsInDocumentAndFrame",
+      "BrowserTest.historyNavigationKeepsNativeMute",
+      "PrivateStorageTest.wipesTwoOriginsWithOnlyWorkersOrCacheAndRestoresTheNetworkSettings",
+      "PrivateStorageTest.retiredProfileHasNoCookiesLocalStorageDatabasesCachesOrWorkers",
+      "ReliabilityTest.neverRestoresTruncatedUrlsAndPreservesOldIndices",
+      "ReliabilityTest.coldAndWarmExternalLinksAtTabLimitDoNotDiscardAnything",
+      "ReliabilityTest.disabledHistoryDoesNotOfferOldSuggestionsOrSaveNewVisits",
+      "ReliabilityTest.lastPrivateTabClearsSessionAndTracksProfileUntilDeletion",
+      "ReliabilityTest.coldIntentReusesMatchingRestoredTabEvenWhenFull",
+      "ReliabilityTest.cancellingSlowNavigationNeverSavesUncommittedDestination",
+      "ReliabilityTest.homeAndDesktopSurviveRecreationAndDraftSurvivesRotation",
+      "ReliabilityTest.verifyMuteDetectsAndRepairsALostFlag",
+      "ReliabilityTest.rapidNavigationSupersedesSlowDocumentAndKeepsBackStack",
+      "ReliabilityTest.watchdogCoversBackgroundTabsWhileVisible",
+      "ReliabilityTest.confirmedWipeRemovesCookiesStorageHistoryAndRestoredTabs",
+      "ShieldsTest.lateMutationsAndLargeDomSurviveRouteChanges",
+      "ShieldsTest.automaticAndScriptedWindowsNeverReceiveATransport",
+      "ShieldsTest.realSiteControlsReloadIndependentlyAndLegacyKeepsTrackingBlocked",
+      "ShieldsTest.stalledListDoesNotBlockAnotherDownloadOrDuplicateRequests",
+      "ShieldsTest.oneBrokenPublisherNeverInvalidatesHealthySiblings",
+      "ShieldsTest.fourCombinationsAndCosmeticLimitsWithPackagedLists",
+      "ShieldsTest.workerIsCountedOnceAndNotAttributedToOpenTab",
+      "SilenceTest.checksStrictPolicyAndTopLevelMedia",
+      "SilenceTest.guardsNestedSrcdocAndBlobPlayers",
+      "SilenceTest.discardsAViewWithoutTheDocumentGuard",
+      "SilenceTest.blocksSpeechVibrationAndSwitchingOutputs",
+      "SilenceTest.reroutingPreservesWebAudioConnectionsAndOfflineRendering",
+      "SilenceTest.protectsEarlyDetachedClonedAndShadowPlayers",
+      "SilenceTest.sameUrlReloadAndHistoryRequireNewChecks",
+      "SilenceTest.protectsNewEmptyFramesBeforeTheirFirstNavigation",
+      "SilenceTest.checkButtonRepairsSettingsAndDoesNotChangeDeviceVolume",
+      "SilenceTest.expiresOnlyTheCurrentUnansweredCheck"
+    ],
+    "observations": [
+      "MULTI workers=0 caches=0 networkRestored=true",
+      "STORAGE deleteBrowsingData=true callback=true remaining=[false,false,false,false,false]",
+      "PRIVATE cookie_localStorage_indexedDB_cache_worker=[true,true,true,true,true] after=[false,false,false,false,false] normalPreserved=true",
+      "CLOSED registered=true pending=5 verified=false",
+      "WIPE deleteBrowsingData=true indexedDB_cache_worker=[true,true,true]",
+      "GUARD missingDocumentClosed=true",
+      "GUARD staleDeadlineIgnored=true timeoutClosed=true retryVerified=true"
+    ]
+  },
+  "network": {
+    "passed": 1,
+    "failed": 0,
+    "tests": [
+      "ShieldsTest.livePublisherCheck"
+    ],
+    "observations": [
+      "LIST easylist ListStatus(version=202612292151, checked=1798581495143, attempted=1798581495143, failed=false)",
+      "LIST easylistspanish ListStatus(version=202612292152, checked=1798581494147, attempted=1798581494147, failed=false)",
+      "LIST easyprivacy ListStatus(version=202612292151, checked=1798581494997, attempted=1798581494997, failed=false)"
+    ]
+  },
+  "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+  "process_restart": [
+    "SEED closedPending=1 totalPending=2 wipe=true",
+    "REOPEN registered=0 verified=true eraseRecovered=true updatedCache=true corruptCacheRecovered=true siblingUnchanged=true"
+  ],
+  "signed": {
+    "releaseStress": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 8.999,
+      "max_packet_gap_s": 0.138,
+      "decoded_seconds": 8.777,
+      "requested_seconds": 9,
+      "events_s": {
+        "tap": 1.126,
+        "verified": 4.785
+      },
+      "coverage_fraction": 0.9752,
+      "sparse": false,
+      "peak_dbfs": -76.2,
+      "rms_dbfs": -112.8,
+      "samples_per_channel": 387072,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -129.1,
+        "730": -126.7,
+        "953": -126.9,
+        "1191": -122.1
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.012033,
+        "last_packet_s": 8.992736,
+        "max_packet_gap_s": 0.036,
+        "decoded_seconds": 8.77,
+        "requested_seconds": 9,
+        "events_s": {
+          "tap": 1.126,
+          "verified": 4.785
+        },
+        "coverage_fraction": 0.9744,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -112.7,
+        "samples_per_channel": 386737,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -128.0,
+          "730": -126.2,
+          "953": -127.5,
+          "1191": -121.7
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 789,
+        "peak_int": 4,
+        "nonzero_samples": 951
+      },
+      "zero_clock": true,
+      "package": "app.bruma.browser",
+      "version": "1.3.0",
+      "version_code": 6,
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+      "cold": false,
+      "auto_start": false,
+      "private": false,
+      "secure_window": false,
+      "player": [
+        "running",
+        3.004023,
+        3.201747,
+        3.003951,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        97,
+        true
+      ],
+      "observations": 17,
+      "max_playback_s": [
+        3.004023,
+        3.201747,
+        3.003951
+      ]
+    },
+    "releaseCold": {
+      "first_packet_s": 0.004,
+      "last_packet_s": 9.012,
+      "max_packet_gap_s": 0.13,
+      "decoded_seconds": 8.754,
+      "requested_seconds": 9,
+      "events_s": {
+        "tap": 1.13,
+        "verified": 4.794
+      },
+      "coverage_fraction": 0.9727,
+      "sparse": false,
+      "peak_dbfs": -76.4,
+      "rms_dbfs": -113.0,
+      "samples_per_channel": 386048,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -130.8,
+        "730": -131.5,
+        "953": -127.5,
+        "1191": -121.8
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.012251,
+        "last_packet_s": 8.9989,
+        "max_packet_gap_s": 0.034,
+        "decoded_seconds": 8.743,
+        "requested_seconds": 9,
+        "events_s": {
+          "tap": 1.13,
+          "verified": 4.794
+        },
+        "coverage_fraction": 0.9715,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -112.9,
+        "samples_per_channel": 385578,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -130.3,
+          "730": -128.0,
+          "953": -129.2,
+          "1191": -122.6
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 752,
+        "peak_int": 4,
+        "nonzero_samples": 885
+      },
+      "zero_clock": true,
+      "package": "app.bruma.browser",
+      "version": "1.3.0",
+      "version_code": 6,
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+      "cold": true,
+      "auto_start": false,
+      "private": false,
+      "secure_window": false,
+      "player": [
+        "running",
+        3.006314,
+        3.202708,
+        3.003638,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        95,
+        true
+      ],
+      "observations": 17,
+      "max_playback_s": [
+        3.006314,
+        3.202708,
+        3.003638
+      ]
+    },
+    "releaseArrival": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 12.005,
+      "max_packet_gap_s": 0.172,
+      "decoded_seconds": 11.61,
+      "requested_seconds": 12,
+      "events_s": {
+        "load": 1.143,
+        "verified": 8.085
+      },
+      "coverage_fraction": 0.9675,
+      "sparse": false,
+      "peak_dbfs": -76.4,
+      "rms_dbfs": -112.4,
+      "samples_per_channel": 512000,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -130.1,
+        "730": -127.7,
+        "953": -124.5,
+        "1191": -123.7
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.009586,
+        "last_packet_s": 11.991591,
+        "max_packet_gap_s": 0.053,
+        "decoded_seconds": 11.599,
+        "requested_seconds": 12,
+        "events_s": {
+          "load": 1.143,
+          "verified": 8.085
+        },
+        "coverage_fraction": 0.9666,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -112.2,
+        "samples_per_channel": 511502,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -128.6,
+          "730": -126.9,
+          "953": -126.0,
+          "1191": -122.9
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 1000,
+        "peak_int": 4,
+        "nonzero_samples": 1395
+      },
+      "zero_clock": true,
+      "package": "app.bruma.browser",
+      "version": "1.3.0",
+      "version_code": 6,
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+      "cold": true,
+      "auto_start": true,
+      "private": false,
+      "secure_window": false,
+      "player": [
+        "running",
+        0,
+        5.002931,
+        0,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        148,
+        true
+      ],
+      "observations": 26,
+      "max_playback_s": [
+        0,
+        5.002931,
+        0
+      ]
+    },
+    "releasePrivate": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 8.989,
+      "max_packet_gap_s": 0.133,
+      "decoded_seconds": 8.87,
+      "requested_seconds": 9,
+      "events_s": {
+        "tap": 1.12,
+        "verified": 4.759
+      },
+      "coverage_fraction": 0.9856,
+      "sparse": false,
+      "peak_dbfs": -76.2,
+      "rms_dbfs": -117.1,
+      "samples_per_channel": 391168,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -127.7,
+        "730": -131.6,
+        "953": -126.8,
+        "1191": -125.0
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.005049,
+        "last_packet_s": 8.992841,
+        "max_packet_gap_s": 0.046,
+        "decoded_seconds": 8.87,
+        "requested_seconds": 9,
+        "events_s": {
+          "tap": 1.12,
+          "verified": 4.759
+        },
+        "coverage_fraction": 0.9855,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -117.0,
+        "samples_per_channel": 391161,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -129.6,
+          "730": -131.2,
+          "953": -127.0,
+          "1191": -125.5
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 747,
+        "peak_int": 4,
+        "nonzero_samples": 302
+      },
+      "zero_clock": true,
+      "package": "app.bruma.browser",
+      "version": "1.3.0",
+      "version_code": 6,
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+      "cold": false,
+      "auto_start": false,
+      "private": true,
+      "secure_window": true,
+      "player": [
+        "running",
+        2.9825,
+        3.176062,
+        2.981016,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        97,
+        true
+      ],
+      "observations": 17,
+      "max_playback_s": [
+        2.9825,
+        3.176062,
+        2.981016
+      ]
+    },
+    "baseline": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 8.983,
+      "max_packet_gap_s": 0.057,
+      "decoded_seconds": 8.916,
+      "requested_seconds": 9,
+      "events_s": {
+        "baseline": 1.136
+      },
+      "coverage_fraction": 0.9907,
+      "sparse": false,
+      "peak_dbfs": -81.8,
+      "rms_dbfs": -118.7,
+      "samples_per_channel": 393216,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -129.2,
+        "730": -129.9,
+        "953": -127.2,
+        "1191": -127.6
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.007977,
+        "last_packet_s": 8.989309,
+        "max_packet_gap_s": 0.046,
+        "decoded_seconds": 8.926,
+        "requested_seconds": 9,
+        "events_s": {
+          "baseline": 1.136
+        },
+        "coverage_fraction": 0.9918,
+        "sparse": false,
+        "peak_dbfs": -84.3,
+        "rms_dbfs": -118.6,
+        "samples_per_channel": 393646,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -128.9,
+          "730": -129.0,
+          "953": -129.0,
+          "1191": -127.9
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 789,
+        "peak_int": 2,
+        "nonzero_samples": 336
+      },
+      "zero_clock": true
+    }
+  },
+  "local_cleanup_http_requests": 0,
+  "preliminary_update": {
+    "system": 17,
+    "package": "app.bruma.browser",
+    "earlier": {
+      "code": 5,
+      "version": "1.3.0"
+    },
+    "updated": {
+      "code": 6,
+      "version": "1.3.0",
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4"
+    },
+    "source": "Resumen de la salida anterior al reinicio del equipo. El archivo temporal original de este paso no se conservó.",
+    "terminal": [
+      "versionCode=5 minSdk=26 targetSdk=36",
+      "Success 1.3.0",
+      "UPDATE_5_TO_6_OK 17"
+    ]
+  },
+  "setup_retries": [
+    "Tras reiniciar el equipo se repitieron desde cero las pruebas de la entrega final de Android 17. La comprobación de 72 segundos se había guardado previamente. Se conserva por separado."
+  ],
+  "https": [
+    {
+      "website": "https://example.org/",
+      "native": "1 de 1",
+      "page": "1 de 1"
+    },
+    {
+      "website": "https://www.wikipedia.org/",
+      "native": "2 de 2",
+      "page": "2 de 2"
+    },
+    {
+      "website": "https://www.google.com/",
+      "native": "3 de 3",
+      "page": "3 de 3"
+    }
+  ],
+  "multimedia": {
+    "stressControl": {
+      "first_packet_s": 0.014,
+      "last_packet_s": 8.011,
+      "max_packet_gap_s": 0.097,
+      "decoded_seconds": 7.755,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.224
+      },
+      "coverage_fraction": 0.9694,
+      "sparse": false,
+      "peak_dbfs": -35.3,
+      "rms_dbfs": -46.3,
+      "samples_per_channel": 342016,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -45.0,
+        "730": -48.9,
+        "953": -46.8,
+        "1191": -45.1
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.004913,
+        "last_packet_s": 7.998023,
+        "max_packet_gap_s": 0.063,
+        "decoded_seconds": 7.759,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.224
+        },
+        "coverage_fraction": 0.9698,
+        "sparse": false,
+        "peak_dbfs": -35.3,
+        "rms_dbfs": -46.3,
+        "samples_per_channel": 342153,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -45.0,
+          "730": -49.0,
+          "953": -46.9,
+          "1191": -45.2
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 691,
+        "peak_int": 564,
+        "nonzero_samples": 465637
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.370638,
+        7.329281,
+        2.370629,
+        false,
+        false,
+        "visible",
+        false,
+        1,
+        1,
+        1,
+        217,
+        false
+      ]
+    },
+    "nativeOnly": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 7.986,
+      "max_packet_gap_s": 0.034,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.123
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.008158,
+        "last_packet_s": 7.993508,
+        "max_packet_gap_s": 0.019,
+        "decoded_seconds": 7.991,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.123
+        },
+        "coverage_fraction": 0.9989,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352419,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 692,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        3.997081,
+        0.73748,
+        3.997085,
+        false,
+        false,
+        "visible",
+        false,
+        1,
+        1,
+        1,
+        274,
+        false
+      ]
+    },
+    "scriptOnly": {
+      "first_packet_s": 0.003,
+      "last_packet_s": 8.0,
+      "max_packet_gap_s": 0.039,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 2.661
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.010303,
+        "last_packet_s": 7.991232,
+        "max_packet_gap_s": 0.021,
+        "decoded_seconds": 7.987,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 2.661
+        },
+        "coverage_fraction": 0.9984,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352219,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 693,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        0.709699,
+        1.556895,
+        0.686702,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        287,
+        true
+      ]
+    },
+    "stress": {
+      "first_packet_s": 0.009,
+      "last_packet_s": 7.992,
+      "max_packet_gap_s": 0.039,
+      "decoded_seconds": 7.964,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 2.552
+      },
+      "coverage_fraction": 0.9956,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 351232,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.001529,
+        "last_packet_s": 7.99658,
+        "max_packet_gap_s": 0.034,
+        "decoded_seconds": 7.984,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 2.552
+        },
+        "coverage_fraction": 0.9979,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352075,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 675,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        0.690482,
+        1.673762,
+        0.690468,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        289,
+        true
+      ]
+    },
+    "repair": {
+      "first_packet_s": 0.004,
+      "last_packet_s": 8.003,
+      "max_packet_gap_s": 0.036,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.301,
+        "restored": 5.109
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.01252,
+        "last_packet_s": 7.998913,
+        "max_packet_gap_s": 0.03,
+        "decoded_seconds": 7.988,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.301,
+          "restored": 5.109
+        },
+        "coverage_fraction": 0.9985,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352270,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 693,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        0.146004,
+        5.292191,
+        0.135009,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        394,
+        true
+      ],
+      "repair_observed_ms": 1807
+    },
+    "arrivalControl": {
+      "first_packet_s": 0.006,
+      "last_packet_s": 8.002,
+      "max_packet_gap_s": 0.034,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "load": 3.178
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -35.2,
+      "rms_dbfs": -46.3,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -45.1,
+        "730": -49.0,
+        "953": -46.9,
+        "1191": -45.1
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.006375,
+        "last_packet_s": 7.99219,
+        "max_packet_gap_s": 0.025,
+        "decoded_seconds": 7.988,
+        "requested_seconds": 8,
+        "events_s": {
+          "load": 3.178
+        },
+        "coverage_fraction": 0.9985,
+        "sparse": false,
+        "peak_dbfs": -35.2,
+        "rms_dbfs": -46.3,
+        "samples_per_channel": 352275,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -45.0,
+          "730": -48.9,
+          "953": -46.8,
+          "1191": -45.2
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 700,
+        "peak_int": 570,
+        "nonzero_samples": 470734
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.209675,
+        7.054062,
+        2.209652,
+        false,
+        false,
+        "visible",
+        false,
+        1,
+        1,
+        1,
+        0,
+        false
+      ]
+    },
+    "arrival": {
+      "first_packet_s": 0.008,
+      "last_packet_s": 7.984,
+      "max_packet_gap_s": 0.032,
+      "decoded_seconds": 7.964,
+      "requested_seconds": 8,
+      "events_s": {
+        "load": 2.543
+      },
+      "coverage_fraction": 0.9956,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 351232,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.001507,
+        "last_packet_s": 7.997364,
+        "max_packet_gap_s": 0.02,
+        "decoded_seconds": 7.996,
+        "requested_seconds": 8,
+        "events_s": {
+          "load": 2.543
+        },
+        "coverage_fraction": 0.9996,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352645,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 707,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        0,
+        6.802443,
+        0,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "control": {
+      "first_packet_s": 0.007,
+      "last_packet_s": 8.005,
+      "max_packet_gap_s": 0.038,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.486
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -35.3,
+      "rms_dbfs": -46.3,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -45.1,
+        "730": -48.9,
+        "953": -46.8,
+        "1191": -45.1
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.012282,
+        "last_packet_s": 7.999073,
+        "max_packet_gap_s": 0.02,
+        "decoded_seconds": 7.991,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.486
+        },
+        "coverage_fraction": 0.9988,
+        "sparse": false,
+        "peak_dbfs": -35.3,
+        "rms_dbfs": -46.3,
+        "samples_per_channel": 352386,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -45.0,
+          "730": -48.9,
+          "953": -46.8,
+          "1191": -45.2
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 702,
+        "peak_int": 566,
+        "nonzero_samples": 468378
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.555962,
+        7.301582,
+        2.555984,
+        false,
+        false,
+        "visible",
+        false,
+        1,
+        1,
+        1,
+        0,
+        false
+      ]
+    },
+    "normal": {
+      "first_packet_s": 0.016,
+      "last_packet_s": 7.99,
+      "max_packet_gap_s": 0.035,
+      "decoded_seconds": 7.964,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.107
+      },
+      "coverage_fraction": 0.9956,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 351232,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.009412,
+        "last_packet_s": 7.990827,
+        "max_packet_gap_s": 0.025,
+        "decoded_seconds": 7.974,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.107
+        },
+        "coverage_fraction": 0.9967,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 351647,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 696,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.456397,
+        7.202642,
+        2.456391,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "private": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 7.989,
+      "max_packet_gap_s": 0.039,
+      "decoded_seconds": 7.964,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 2.916
+      },
+      "coverage_fraction": 0.9956,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 351232,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.002857,
+        "last_packet_s": 7.99893,
+        "max_packet_gap_s": 0.027,
+        "decoded_seconds": 7.985,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 2.916
+        },
+        "coverage_fraction": 0.9981,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352143,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 693,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.257402,
+        7.003664,
+        2.254365,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "new": {
+      "first_packet_s": 0.001,
+      "last_packet_s": 8.0,
+      "max_packet_gap_s": 0.046,
+      "decoded_seconds": 7.872,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.712
+      },
+      "coverage_fraction": 0.9839,
+      "sparse": false,
+      "peak_dbfs": -81.9,
+      "rms_dbfs": -121.1,
+      "samples_per_channel": 347136,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -136.8,
+        "730": -130.9,
+        "953": -136.4,
+        "1191": -123.9
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.006467,
+        "last_packet_s": 7.986648,
+        "max_packet_gap_s": 0.046,
+        "decoded_seconds": 7.866,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.712
+        },
+        "coverage_fraction": 0.9833,
+        "sparse": false,
+        "peak_dbfs": -84.3,
+        "rms_dbfs": -121.0,
+        "samples_per_channel": 346891,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -138.7,
+          "730": -132.7,
+          "953": -138.2,
+          "1191": -124.8
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 662,
+        "peak_int": 2,
+        "nonzero_samples": 164
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        3.048226,
+        7.704421,
+        3.03909,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "allow": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 7.997,
+      "max_packet_gap_s": 0.035,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.443
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -82.2,
+      "rms_dbfs": -124.4,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -136.9,
+        "730": -132.7,
+        "953": -132.1,
+        "1191": -132.6
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.004362,
+        "last_packet_s": 7.99685,
+        "max_packet_gap_s": 0.02,
+        "decoded_seconds": 7.995,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.443
+        },
+        "coverage_fraction": 0.9993,
+        "sparse": false,
+        "peak_dbfs": -84.3,
+        "rms_dbfs": -124.3,
+        "samples_per_channel": 352565,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -133.1,
+          "730": -133.1,
+          "953": -133.4,
+          "1191": -132.7
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 701,
+        "peak_int": 2,
+        "nonzero_samples": 77
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.454567,
+        7.200795,
+        2.454389,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "full": {
+      "first_packet_s": 0.008,
+      "last_packet_s": 7.997,
+      "max_packet_gap_s": 0.152,
+      "decoded_seconds": 7.709,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.377
+      },
+      "coverage_fraction": 0.9636,
+      "sparse": false,
+      "peak_dbfs": -76.7,
+      "rms_dbfs": -111.1,
+      "samples_per_channel": 339968,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -126.3,
+        "730": -126.7,
+        "953": -124.2,
+        "1191": -122.9
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.006047,
+        "last_packet_s": 7.995074,
+        "max_packet_gap_s": 0.024,
+        "decoded_seconds": 7.716,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.377
+        },
+        "coverage_fraction": 0.9645,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -111.0,
+        "samples_per_channel": 340259,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -129.3,
+          "730": -127.5,
+          "953": -127.3,
+          "1191": -124.0
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 685,
+        "peak_int": 4,
+        "nonzero_samples": 1355
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.454627,
+        7.202771,
+        2.454622,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "background": {
+      "first_packet_s": 0.004,
+      "last_packet_s": 11.996,
+      "max_packet_gap_s": 0.11,
+      "decoded_seconds": 11.749,
+      "requested_seconds": 12,
+      "events_s": {
+        "play": 2.731,
+        "back": 5.884
+      },
+      "coverage_fraction": 0.9791,
+      "sparse": false,
+      "peak_dbfs": -76.3,
+      "rms_dbfs": -113.2,
+      "samples_per_channel": 518144,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -128.2,
+        "730": -127.5,
+        "953": -126.1,
+        "1191": -121.2
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.012847,
+        "last_packet_s": 11.994226,
+        "max_packet_gap_s": 0.03,
+        "decoded_seconds": 11.75,
+        "requested_seconds": 12,
+        "events_s": {
+          "play": 2.731,
+          "back": 5.884
+        },
+        "coverage_fraction": 0.9792,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -113.0,
+        "samples_per_channel": 518196,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -131.2,
+          "730": -130.0,
+          "953": -126.3,
+          "1191": -124.0
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 1043,
+        "peak_int": 4,
+        "nonzero_samples": 1084
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        1.425822,
+        2.537868,
+        1.425817,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "switch": {
+      "first_packet_s": 0.006,
+      "last_packet_s": 11.996,
+      "max_packet_gap_s": 0.116,
+      "decoded_seconds": 11.819,
+      "requested_seconds": 12,
+      "events_s": {
+        "play": 2.771,
+        "back": 6.151
+      },
+      "coverage_fraction": 0.9849,
+      "sparse": false,
+      "peak_dbfs": -76.1,
+      "rms_dbfs": -116.9,
+      "samples_per_channel": 521216,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -129.4,
+        "730": -128.7,
+        "953": -126.7,
+        "1191": -126.0
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.008148,
+        "last_packet_s": 11.990061,
+        "max_packet_gap_s": 0.06,
+        "decoded_seconds": 11.844,
+        "requested_seconds": 12,
+        "events_s": {
+          "play": 2.771,
+          "back": 6.151
+        },
+        "coverage_fraction": 0.987,
+        "sparse": false,
+        "peak_dbfs": -78.3,
+        "rms_dbfs": -116.8,
+        "samples_per_channel": 522303,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -128.9,
+          "730": -128.9,
+          "953": -128.7,
+          "1191": -127.1
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 1027,
+        "peak_int": 4,
+        "nonzero_samples": 499
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        1.126127,
+        2.346242,
+        1.12609,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "crossControl": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 7.996,
+      "max_packet_gap_s": 0.042,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.312
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -35.3,
+      "rms_dbfs": -46.3,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -45.0,
+        "730": -48.9,
+        "953": -46.8,
+        "1191": -45.2
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.018817,
+        "last_packet_s": 7.991157,
+        "max_packet_gap_s": 0.022,
+        "decoded_seconds": 7.975,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.312
+        },
+        "coverage_fraction": 0.9969,
+        "sparse": false,
+        "peak_dbfs": -35.3,
+        "rms_dbfs": -46.3,
+        "samples_per_channel": 351714,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -45.0,
+          "730": -49.0,
+          "953": -46.9,
+          "1191": -45.1
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 698,
+        "peak_int": 565,
+        "nonzero_samples": 471028
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.334259,
+        7.102534,
+        2.334238,
+        false,
+        false,
+        "visible",
+        false,
+        1,
+        1,
+        1,
+        0,
+        false
+      ]
+    },
+    "cross": {
+      "first_packet_s": 0.0,
+      "last_packet_s": 7.997,
+      "max_packet_gap_s": 0.036,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 3.073
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "537": -180.0,
+        "730": -180.0,
+        "953": -180.0,
+        "1191": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.010863,
+        "last_packet_s": 7.991208,
+        "max_packet_gap_s": 0.019,
+        "decoded_seconds": 7.982,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 3.073
+        },
+        "coverage_fraction": 0.9978,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352022,
+        "channels": 2,
+        "signal_dbfs": {
+          "537": -180.0,
+          "730": -180.0,
+          "953": -180.0,
+          "1191": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 697,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        "running",
+        2.258329,
+        7.004801,
+        2.255726,
+        true,
+        true,
+        "visible",
+        true,
+        0,
+        0,
+        0,
+        0,
+        true
+      ]
+    },
+    "directControl": {
+      "first_packet_s": 0.008,
+      "last_packet_s": 8.004,
+      "max_packet_gap_s": 0.036,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 2.824
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -50.1,
+      "rms_dbfs": -55.2,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "1681": -50.4
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.006662,
+        "last_packet_s": 7.999898,
+        "max_packet_gap_s": 0.038,
+        "decoded_seconds": 7.996,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 2.824
+        },
+        "coverage_fraction": 0.9996,
+        "sparse": false,
+        "peak_dbfs": -50.1,
+        "rms_dbfs": -55.2,
+        "samples_per_channel": 352645,
+        "channels": 2,
+        "signal_dbfs": {
+          "1681": -50.3
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 711,
+        "peak_int": 103,
+        "nonzero_samples": 465630
+      },
+      "zero_clock": true,
+      "player": [
+        9.503,
+        482,
+        false,
+        0.12236067588151796,
+        0.09132689398761024,
+        57
+      ]
+    },
+    "direct": {
+      "first_packet_s": 0.004,
+      "last_packet_s": 7.999,
+      "max_packet_gap_s": 0.037,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 2.765
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "1681": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.001825,
+        "last_packet_s": 7.996465,
+        "max_packet_gap_s": 0.02,
+        "decoded_seconds": 7.998,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 2.765
+        },
+        "coverage_fraction": 0.9997,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 352698,
+        "channels": 2,
+        "signal_dbfs": {
+          "1681": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 713,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        9.503,
+        477,
+        true,
+        0,
+        0.09126112371206639,
+        57
+      ]
+    },
+    "rtcControl": {
+      "first_packet_s": 0.006,
+      "last_packet_s": 7.998,
+      "max_packet_gap_s": 0.118,
+      "decoded_seconds": 7.755,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 2.772
+      },
+      "coverage_fraction": 0.9694,
+      "sparse": false,
+      "peak_dbfs": -49.7,
+      "rms_dbfs": -55.4,
+      "samples_per_channel": 342016,
+      "channels": 2,
+      "signal_dbfs": {
+        "1681": -50.3
+      },
+      "all_samples_zero": false,
+      "pcm_s16": {
+        "first_packet_s": 0.01008,
+        "last_packet_s": 7.996305,
+        "max_packet_gap_s": 0.058,
+        "decoded_seconds": 7.762,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 2.772
+        },
+        "coverage_fraction": 0.9702,
+        "sparse": false,
+        "peak_dbfs": -50.1,
+        "rms_dbfs": -55.4,
+        "samples_per_channel": 342294,
+        "channels": 2,
+        "signal_dbfs": {
+          "1681": -50.3
+        },
+        "all_samples_zero": false,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 695,
+        "peak_int": 103,
+        "nonzero_samples": 433223
+      },
+      "zero_clock": true,
+      "player": [
+        9.577,
+        487,
+        true,
+        0,
+        0.09148100663187204,
+        56
+      ]
+    },
+    "rtc": {
+      "first_packet_s": 0.01,
+      "last_packet_s": 8.005,
+      "max_packet_gap_s": 0.035,
+      "decoded_seconds": 7.988,
+      "requested_seconds": 8,
+      "events_s": {
+        "play": 2.668
+      },
+      "coverage_fraction": 0.9985,
+      "sparse": false,
+      "peak_dbfs": -180.0,
+      "rms_dbfs": -180.0,
+      "samples_per_channel": 352256,
+      "channels": 2,
+      "signal_dbfs": {
+        "1681": -180.0
+      },
+      "all_samples_zero": true,
+      "pcm_s16": {
+        "first_packet_s": 0.008852,
+        "last_packet_s": 7.989654,
+        "max_packet_gap_s": 0.031,
+        "decoded_seconds": 7.974,
+        "requested_seconds": 8,
+        "events_s": {
+          "play": 2.668
+        },
+        "coverage_fraction": 0.9968,
+        "sparse": false,
+        "peak_dbfs": -180.0,
+        "rms_dbfs": -180.0,
+        "samples_per_channel": 351658,
+        "channels": 2,
+        "signal_dbfs": {
+          "1681": -180.0
+        },
+        "all_samples_zero": true,
+        "format": "s16le",
+        "rate": 44100,
+        "packets": 706,
+        "peak_int": 0,
+        "nonzero_samples": 0
+      },
+      "zero_clock": true,
+      "player": [
+        9.693,
+        496,
+        true,
+        0,
+        0.0919701760477715,
+        57
+      ]
+    }
+  },
+  "incomplete_captures": []
+}

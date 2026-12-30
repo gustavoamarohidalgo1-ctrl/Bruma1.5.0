@@ -1,0 +1,266 @@
+{
+  "package": "app.bruma.browser",
+  "earlier": "1.2.0",
+  "earlier_sha256": "ffeb296f172e7d646baf185f325cdc8bedbf3d3388df03521554bd7bd7622d2e",
+  "release": "1.3.0",
+  "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4",
+  "android15": [
+    {
+      "step": "install",
+      "version": "1.2.0",
+      "sha256": "ffeb296f172e7d646baf185f325cdc8bedbf3d3388df03521554bd7bd7622d2e"
+    },
+    {
+      "step": "anterior",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/es-anuncio",
+        "Pestañas",
+        "1"
+      ]
+    },
+    {
+      "step": "preparado",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/probe",
+        "Pestañas",
+        "2"
+      ]
+    },
+    {
+      "step": "install",
+      "version": "1.3.0",
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4"
+    },
+    {
+      "step": "actualizacion",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/probe",
+        "Pestañas",
+        "2",
+        "En silencio. Ver protección de audio"
+      ]
+    },
+    {
+      "step": "excepcion",
+      "labels": [
+        "Bloquear anuncios, desactivado",
+        "Bloquear rastreadores, activado"
+      ]
+    },
+    {
+      "step": "favorito",
+      "labels": [
+        "Favoritos",
+        "Pruebas de Bruma",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "step": "pestanas",
+      "labels": [
+        "Normales",
+        "Privadas",
+        "Seleccionar Pruebas de Bruma"
+      ]
+    },
+    {
+      "step": "silencio",
+      "labels": [
+        "Silencio permanente",
+        "Silencio nativo",
+        "Protección de página",
+        "Comprobar ahora"
+      ]
+    },
+    {
+      "step": "comprobado",
+      "labels": [
+        "1 vista verificada",
+        "1 de 1",
+        "1 de 1"
+      ]
+    }
+  ],
+  "android16": [
+    {
+      "step": "install",
+      "version": "1.2.0",
+      "sha256": "ffeb296f172e7d646baf185f325cdc8bedbf3d3388df03521554bd7bd7622d2e"
+    },
+    {
+      "step": "anterior",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/es-anuncio",
+        "Pestañas",
+        "1"
+      ]
+    },
+    {
+      "step": "preparado",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/probe",
+        "Pestañas",
+        "2"
+      ]
+    },
+    {
+      "step": "install",
+      "version": "1.3.0",
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4"
+    },
+    {
+      "step": "actualizacion",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/probe",
+        "Pestañas",
+        "2",
+        "En silencio. Ver protección de audio"
+      ]
+    },
+    {
+      "step": "excepcion",
+      "labels": [
+        "Bloquear anuncios, desactivado",
+        "Bloquear rastreadores, activado"
+      ]
+    },
+    {
+      "step": "favorito",
+      "labels": [
+        "Favoritos",
+        "Pruebas de Bruma",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "step": "pestanas",
+      "labels": [
+        "Normales",
+        "Privadas",
+        "Seleccionar Pruebas de Bruma"
+      ]
+    },
+    {
+      "step": "silencio",
+      "labels": [
+        "Silencio permanente",
+        "Silencio nativo",
+        "Protección de página",
+        "Comprobar ahora"
+      ]
+    },
+    {
+      "step": "comprobado",
+      "labels": [
+        "1 vista verificada",
+        "1 de 1",
+        "1 de 1"
+      ]
+    }
+  ],
+  "android17": [
+    {
+      "step": "install",
+      "version": "1.2.0",
+      "sha256": "ffeb296f172e7d646baf185f325cdc8bedbf3d3388df03521554bd7bd7622d2e"
+    },
+    {
+      "step": "anterior",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/es-anuncio",
+        "Pestañas",
+        "1"
+      ]
+    },
+    {
+      "step": "preparado",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/probe",
+        "Pestañas",
+        "2"
+      ]
+    },
+    {
+      "step": "install",
+      "version": "1.3.0",
+      "sha256": "539e69c6bae5b23544c58ebd72b03ab6e2e8a77d3799f8606c09879bca7813b4"
+    },
+    {
+      "step": "actualizacion",
+      "labels": [
+        "Editar dirección, http://127.0.0.1:18766/probe",
+        "Pestañas",
+        "2",
+        "En silencio. Ver protección de audio"
+      ]
+    },
+    {
+      "step": "excepcion",
+      "labels": [
+        "Bloquear anuncios, desactivado",
+        "Bloquear rastreadores, activado"
+      ]
+    },
+    {
+      "step": "favorito",
+      "labels": [
+        "Favoritos",
+        "Pruebas de Bruma",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "step": "pestanas",
+      "labels": [
+        "Normales",
+        "Privadas",
+        "Seleccionar Pruebas de Bruma"
+      ]
+    },
+    {
+      "step": "silencio",
+      "labels": [
+        "Silencio permanente",
+        "Silencio nativo",
+        "Protección de página",
+        "Comprobar ahora"
+      ]
+    },
+    {
+      "step": "comprobado",
+      "labels": [
+        "1 vista verificada",
+        "1 de 1",
+        "1 de 1"
+      ]
+    },
+    {
+      "step": "proteccion",
+      "labels": [
+        "Bloquear anuncios, activado",
+        "Bloquear rastreadores, activado"
+      ]
+    },
+    {
+      "step": "listas",
+      "labels": [
+        "EasyList",
+        "EasyList Spanish",
+        "EasyPrivacy"
+      ]
+    },
+    {
+      "step": "inicio",
+      "labels": [
+        "Bloqueos",
+        "Buscar o escribir URL"
+      ]
+    },
+    {
+      "step": "limpieza",
+      "labels": [
+        "Limpieza privada"
+      ]
+    }
+  ]
+}

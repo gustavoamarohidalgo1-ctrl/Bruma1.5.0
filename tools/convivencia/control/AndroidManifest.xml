@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="lab.control" android:versionCode="1" android:versionName="1.0">
+
+    <application android:allowBackup="false" android:label="Laboratorio control" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".Inicio" android:exported="true"/>
+
+    </application>
+</manifest>
